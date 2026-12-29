@@ -1,0 +1,12 @@
+23a332493733a275d2f6a16ae1590dd71a9677a459ead6e098b0a3ee89cdf059  fengqi-sishi-v2.4-android.apk
+6af4eca7d4b21469c185133d98fb14692bbe946369b7aa4e6435de2447ef70b0  fengqi-sishi-v2.4-iphone-lockscreens.zip
+6e9ace6d6dda6df562c04d53a4c8e28e5e02181e0c8d0f81968c744634953437  fengqi-sishi-v2.4-iphone-pwa.zip
+5b8390aee7aa9106619040e5f8a57f522253aaba08a5a17d1b882b6119aa1a8c  fengqi-sishi-v2.4-iphone-xcode.zip
+987cb3a91b5922736deab67718fdeebcb2750e7e16ab3a60e10f038339abb6a8  fengqi-sishi-v2.4-macos-apple-silicon.zip
+7bd5db9519405ac5a36db9b013f5114688ee9c3e0e1639ec4ef14d3582708d01  fengqi-sishi-v2.4-macos-intel.zip
+5fdf4c9a3298ff06239105c6c572a5448b2d326c499b95dfa98de385e665a9df  fengqi-sishi-v2.4-readme-zh.txt
+f0499875312e3beb885c226913763d6de2840b2be504b9368f76630b6c81c3c2  fengqi-sishi-v2.4-release-notes.txt
+a5d90e90ba2d201d5f9a1edd5bd3c66c6286aeacc8c2b67781a129f224b23761  fengqi-sishi-v2.4-web.html
+0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55  fengqi-sishi-v2.4-windows-LICENSE.txt
+106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90  fengqi-sishi-v2.4-windows-NOTICE.txt
+2797723f8f305dd3eb4367d9170d0c1956691a6e2b27fc748306d3a5fe3c0cde  fengqi-sishi-v2.4-windows-x64.exe
