@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>隐私说明 · 风栖四时 v2.4</title>
   <meta name="description" content="风栖四时 v2.4 隐私说明：不用账号，专注记录和设置只保存在本机 localStorage；定位与 Open-Meteo 天气同步完全可选。">
-  <meta name="theme-color" content="#163b32">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#071f1b">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="风栖四时">
   <meta property="og:locale" content="zh_CN">
@@ -21,9 +21,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/zcool-kuaile-subset.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/lxgw-wenkai-subset.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="assets/fonts/noto-serif-sc-site.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles-ink.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="site-config.js"></script>
   <script src="app.js" defer></script>
@@ -50,15 +49,17 @@
         <img class="brand-icon" src="assets/images/icon-128.png" width="48" height="48" alt="风栖四时应用图标：一只从月亮和叶子之间探出头的小奶牛猫">
         <span class="brand-text">
           <span class="brand-name">风栖四时</span>
-          <span class="brand-en">FENGQI SISHI</span>
+          <span class="brand-en">FENGQI SISHI · v2.4</span>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="主导航">
+        <a href="index.html#update">四时有果</a>
         <a href="index.html#gallery">四季一隅</a>
         <a href="index.html#features">好玩之处</a>
         <a href="index.html#story">迭代手记</a>
         <a href="index.html#download">下载</a>
+        <a href="index.html#install">安装与状态</a>
         <a href="privacy.html" aria-current="page">隐私说明</a>
       </nav>
 
@@ -76,13 +77,14 @@
 
     <div class="mobile-menu" id="mobile-menu" hidden>
       <nav class="mobile-nav" aria-label="移动端导航">
-        <a href="index.html#gallery"><span>01</span>四季一隅</a>
-        <a href="index.html#features"><span>02</span>好玩之处</a>
-        <a href="index.html#story"><span>03</span>迭代手记</a>
-        <a href="index.html#download"><span>04</span>下载</a>
-        <a href="index.html#install"><span>05</span>安装与状态</a>
-        <a href="privacy.html" aria-current="page"><span>06</span>隐私说明</a>
-        <a href="index.html#feedback"><span>07</span>说句话</a>
+        <a href="index.html#update"><span>01</span>四时有果</a>
+        <a href="index.html#gallery"><span>02</span>四季一隅</a>
+        <a href="index.html#features"><span>03</span>好玩之处</a>
+        <a href="index.html#story"><span>04</span>迭代手记</a>
+        <a href="index.html#download"><span>05</span>下载</a>
+        <a href="index.html#install"><span>06</span>安装与状态</a>
+        <a href="privacy.html" aria-current="page"><span>07</span>隐私说明</a>
+        <a href="index.html#feedback"><span>08</span>说句话</a>
       </nav>
       <div class="mobile-menu-foot">
         <a href="index.html#download" data-account="github-repo">GitHub <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
@@ -211,6 +213,7 @@
               <li><strong>Microsoft WebView2</strong> — 其 LICENSE 与 NOTICE 随 Windows 包保留。<a href="assets/licenses/WebView2-LICENSE.txt">LICENSE</a> · <a href="assets/licenses/WebView2-NOTICE.txt">NOTICE</a></li>
               <li><strong>ZCOOL KuaiLe</strong> — SIL Open Font License 1.1，Copyright 2018 The ZCOOL KuaiLe Project Authors。<a href="assets/licenses/ZCOOLKuaiLe-OFL.txt">OFL 原文</a></li>
               <li><strong>LXGW WenKai TC</strong> — SIL Open Font License 1.1，Copyright 2024 The LXGW WenKai Project Authors。<a href="assets/licenses/LXGWWenKaiTC-OFL.txt">OFL 原文</a></li>
+              <li><strong>Noto Serif SC</strong> — SIL Open Font License 1.1，Copyright © 2017–2023 Adobe。<a href="assets/licenses/NotoSerifSC-OFL.txt">OFL 原文</a>（发布页墨边风格使用的宋体）</li>
               <li><strong>Open-Meteo</strong> — 天气数据，CC BY 4.0，按免费非商业 API 条款使用。<a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">条款与署名要求</a></li>
             </ul>
           </section>

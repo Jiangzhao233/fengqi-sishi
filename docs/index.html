@@ -1,32 +1,31 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>风栖四时 v2.4「四时有果」· 把四时，种在一屏里。</title>
-  <meta name="description" content="风栖四时 v2.4「四时有果」正式版：一屏会呼吸的四季草地，四季计时环、果实成熟音、树下新日常、阴天光影与更稳的 Mac 桌面。免费、无需登录、可离线使用。">
-  <meta name="theme-color" content="#163b32">
-  <meta name="color-scheme" content="light">
+  <title>风栖四时 v2.4「四时有果」· 时间，也会开花、结果。</title>
+  <meta name="description" content="风栖四时 v2.4「四时有果」正式版：一屏会呼吸的四季草地，和一棵会跟着四季结果的番茄钟。四季计时环、果实成熟音、树下新日常、阴天光影与 Mac 桌面。免费、无需登录、可离线。">
+  <meta name="theme-color" content="#071f1b">
+  <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="风栖四时">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="风栖四时 v2.4「四时有果」· 把四时，种在一屏里。">
+  <meta property="og:title" content="风栖四时 v2.4「四时有果」· 时间，也会开花、结果。">
   <meta property="og:description" content="春露、夏蒲公英、秋橡果、冬雪球沿着时钟亮起；果实成熟时，叶响、果落、编篮收声。风栖四时 v2.4「四时有果」，免费 · 无需登录 · 可离线。">
   <meta property="og:image" content="og-cover.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="风栖四时 v2.4「四时有果」：深林绿底上的品牌字、手写标语与四季画面。">
+  <meta property="og:image:alt" content="风栖四时 v2.4「四时有果」：墨绿草浪、柔光中的巨型宋体标题，与「时间，也会开花、结果。」">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="风栖四时 v2.4「四时有果」· 把四时，种在一屏里。">
-  <meta name="twitter:description" content="四季计时环、果实成熟音、树下新日常与阴天光影。免费、无需登录、可离线的四季草地与番茄钟。">
+  <meta name="twitter:title" content="风栖四时 v2.4「四时有果」· 时间，也会开花、结果。">
+  <meta name="twitter:description" content="四季计时环、果实成熟音、树下新日常、阴天光影与 Mac 桌面。免费、无需登录、可离线的四季草地与番茄钟。">
   <meta name="twitter:image" content="og-cover.jpg">
 
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/zcool-kuaile-subset.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/lxgw-wenkai-subset.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="assets/fonts/noto-serif-sc-site.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles-ink.css">
   <script>document.documentElement.classList.add('js');</script>
   <script src="site-config.js"></script>
   <script src="app.js" defer></script>
@@ -34,7 +33,6 @@
 <body id="top">
   <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <!-- 本地手绘风图标；无需外网图标库 -->
   <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M14 6l6 6-6 6"/></symbol>
     <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
@@ -49,22 +47,16 @@
     <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="11" rx="2"/><path d="M2 19.5h20"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10M12 14v2.5"/></symbol>
     <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C11 4 6 8 6 14c0 2.4 1.7 4.6 4.5 4.6C16 18.6 20 12 20 4Z"/><path d="M4 20c2.5-5.5 6.5-9.3 11.5-11.5"/></symbol>
-    <symbol id="i-flower" viewBox="0 0 24 24"><path d="M12 11.5c-1-4.9 1.3-7.5 3.4-7.5 2.4 0 3.3 3.5.6 6.2 3.7-1.3 5.8.9 5.4 3.2-.4 2.3-3.7 2.8-6.2.2 1.1 3.9-.9 6.2-3.2 6.2s-4.3-2.3-3.2-6.2c-2.5 2.6-5.8 2.1-6.2-.2-.4-2.3 1.7-4.5 5.4-3.2C5 7.5 5.9 4 8.3 4 10.4 4 12.7 6.6 12 11.5Z"/><circle cx="12" cy="12.8" r="1.9"/></symbol>
-    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.8 1.8M9 2h6M12 2v3"/></symbol>
-    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4-2.5-6.5-7-7 0 4.4 2.6 7 7 7Zm0-2c.3-3.3 2.4-5.6 6-6.5.6 3.8-1.7 6.6-6 6.5Z"/></symbol>
-    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3c1 3-2.5 4.8-2.5 8.2 0 1.3.8 2.3 1.8 2.3 1.8 0 2.3-2.1 2.2-3.7 2.5 1.7 4.5 4.2 4.5 7A6 6 0 0 1 6 16.8c0-4 3.2-6.6 6-13.8Z"/></symbol>
-    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.7-8.9A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1 .5 8.5H7Z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.2 8.1-8 10-4.8-1.9-8-5-8-10V6l8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16v11H9l-4.5 3v-3H4z"/><path d="M8 10h8M8 13h5"/></symbol>
     <symbol id="i-issue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.2"/></symbol>
     <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7 8h10c3 0 4.4 2.5 4.8 5.4.4 3.3-1 4.6-2.9 4.6-1.6 0-2.5-1.2-3.4-2.5H8.5c-.9 1.3-1.8 2.5-3.4 2.5C3.2 18 1.8 16.7 2.2 13.4 2.6 10.5 4 8 7 8Z"/><path d="M7.5 11v3M6 12.5h3M15.5 11.5h.1M18 13h.1"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5S4 15.5 4 9.7A4.2 4.2 0 0 1 12 7.2a4.2 4.2 0 0 1 8 2.5c0 5.8-8 10.8-8 10.8Z"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></symbol>
     <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4-2.5-6.5-7-7 0 4.4 2.6 7 7 7Zm0-2c.3-3.3 2.4-5.6 6-6.5.6 3.8-1.7 6.6-6 6.5Z"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.8 1.8M9 2h6M12 2v3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
   </svg>
 
   <header class="site-header">
@@ -73,11 +65,12 @@
         <img class="brand-icon" src="assets/images/icon-128.png" width="48" height="48" alt="风栖四时应用图标：一只从月亮和叶子之间探出头的小奶牛猫">
         <span class="brand-text">
           <span class="brand-name">风栖四时</span>
-          <span class="brand-en">FENGQI SISHI</span>
+          <span class="brand-en">FENGQI SISHI · v2.4</span>
         </span>
       </a>
 
       <nav class="desktop-nav" aria-label="主导航">
+        <a href="#update">四时有果</a>
         <a href="#gallery">四季一隅</a>
         <a href="#features">好玩之处</a>
         <a href="#story">迭代手记</a>
@@ -86,8 +79,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="header-ext" href="#download" data-account="github-repo">GitHub</a>
-        <a class="header-ext" href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">itch.io</a>
+        <a class="header-ext" href="https://github.com/Jiangzhao233/fengqi-sishi" data-account="github-repo">GitHub ↗</a>
         <a class="header-download" href="#download">下载 <span>v2.4</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
           <svg class="icon menu-icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
@@ -99,17 +91,18 @@
 
     <div class="mobile-menu" id="mobile-menu" hidden>
       <nav class="mobile-nav" aria-label="移动端导航">
-        <a href="#gallery"><span>01</span>四季一隅</a>
-        <a href="#features"><span>02</span>好玩之处</a>
-        <a href="#story"><span>03</span>迭代手记</a>
-        <a href="#download"><span>04</span>下载</a>
-        <a href="#install"><span>05</span>安装与状态</a>
-        <a href="#privacy"><span>06</span>隐私与许可</a>
-        <a href="#feedback"><span>07</span>说句话</a>
+        <a href="#update"><span>01</span>四时有果</a>
+        <a href="#gallery"><span>02</span>四季一隅</a>
+        <a href="#features"><span>03</span>好玩之处</a>
+        <a href="#story"><span>04</span>迭代手记</a>
+        <a href="#download"><span>05</span>下载</a>
+        <a href="#install"><span>06</span>安装与状态</a>
+        <a href="#privacy"><span>07</span>隐私与许可</a>
+        <a href="#feedback"><span>08</span>说句话</a>
       </nav>
       <div class="mobile-menu-foot">
-        <a href="#download" data-account="github-repo">GitHub <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
-        <a href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">itch.io <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+        <a href="https://github.com/Jiangzhao233/fengqi-sishi" data-account="github-repo">GitHub</a>
+        <a href="https://github.com/Jiangzhao233/fengqi-sishi/issues" data-account="github-issues">Issues</a>
         <span>v2.4 · 2026.12.29</span>
       </div>
     </div>
@@ -117,475 +110,372 @@
 
   <main id="main">
     <!-- ============================================================
-         HERO
+         HERO · 柔光墨边 / ink-green meadow poster
     ============================================================ -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
-        <span class="hero-star hero-star--a"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="hero-star hero-star--b"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="hero-star hero-star--c"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="hero-star hero-star--d"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <svg class="hero-sprig hero-sprig--left" viewBox="0 0 120 220" fill="none" aria-hidden="true">
-          <path d="M20 214C24 160 45 99 94 36" stroke="currentColor" stroke-width="1.3"/>
-          <path d="M43 155c-23-2-35-16-38-34 23 1 36 14 38 34ZM65 116c-19-6-27-21-25-39 19 5 28 20 25 39ZM85 77c-15-8-19-22-14-38 15 7 20 21 14 38ZM47 158c16-8 29-6 39 6-15 9-30 7-39-6ZM70 117c17-3 29 3 35 17-17 5-30-1-35-17ZM88 80c16 1 26 9 29 23-16 2-27-5-29-23Z" fill="currentColor" opacity=".55"/>
-        </svg>
-        <svg class="hero-sprig hero-sprig--right" viewBox="0 0 120 200" fill="none" aria-hidden="true">
-          <path d="M105 196C92 147 68 110 24 64" stroke="currentColor" stroke-width="1.3"/>
-          <path d="M71 150c17-9 30-8 41 3-15 10-31 9-41-3ZM53 117c15-10 28-10 41 0-14 11-29 11-41 0ZM38 88c11-11 23-13 37-6-10 13-24 15-37 6Z" fill="currentColor" opacity=".5"/>
-        </svg>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-giant" aria-hidden="true">
+        <span class="g-v">风栖</span>
+        <span class="g-h">四时</span>
       </div>
-
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="hero-overline">
-            <span class="overline-dot" aria-hidden="true"></span>
-            <span>FENGQI SISHI</span>
-            <span class="overline-sep" aria-hidden="true">/</span>
-            <span>v2.4 正式版</span>
-            <span class="overline-sep" aria-hidden="true">/</span>
-            <time datetime="2026-12-29">2026.12.29</time>
-          </p>
-
-          <h1 class="hero-title" id="hero-title">
-            <span class="hero-name">风栖四时</span>
-            <span class="hero-tagline">把四时，<em>种在一屏里。</em></span>
-          </h1>
-
-          <p class="hero-lead">一屏会呼吸的四季草地。樱花、雨帐、树下的猫狗和一本摊开的书，陪你读书、看天气、听雨；这一次，春露、夏蒲公英、秋橡果和冬雪球会沿着时钟亮起——四时有果。</p>
-
-          <div class="hero-cta">
-            <a class="btn btn--sun btn--lg" href="#download" data-account="github-release">
-              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
-              <span>GitHub 下载（全平台）</span>
-              <svg class="icon btn-arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-            </a>
-            <a class="btn btn--ghost btn--lg" href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">
-              <svg class="icon" aria-hidden="true"><use href="#i-gamepad"></use></svg>
-              <span>itch.io 免费下载 / 在线试玩</span>
-            </a>
-          </div>
-
-          <div class="hero-quick" aria-label="直接下载与在线体验">
-            <span class="quick-label">想直接拿：</span>
-            <a class="quick-link" href="downloads/fengqi-sishi-v2.4-android.apk" data-asset="android" download>
-              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
-              <span>Android <strong>APK · 1.9 MB</strong></span>
-            </a>
-            <a class="quick-link" href="downloads/fengqi-sishi-v2.4-windows-x64.exe" data-asset="windows" download>
-              <svg class="icon" aria-hidden="true"><use href="#i-windows"></use></svg>
-              <span>Windows <strong>EXE · 4.2 MB</strong></span>
-            </a>
-            <a class="quick-link quick-link--play" href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
-              <span>网页版直接打开</span>
-            </a>
-          </div>
-
-          <p class="hero-meta" aria-label="免费、无需登录、可离线、v2.4">免费 <span aria-hidden="true">·</span> 无需登录 <span aria-hidden="true">·</span> 可离线 <span aria-hidden="true">·</span> v2.4</p>
+      <div class="hero-copy">
+        <p class="hero-eyebrow"><span>风栖四时</span><span>v2.4 更新</span><span>2026.12.29</span></p>
+        <h1 id="hero-title">时间，也会<br><em>开花、结果。</em></h1>
+        <p class="hero-lead">一屏会呼吸的四季草地，和一棵会跟着四季结果的番茄钟。这一次，春露、夏蒲公英、秋橡果与冬雪球沿着时钟亮起——四时有果。</p>
+        <div class="hero-actions">
+          <a class="ink-btn ink-btn--gold" href="#download">下载 v2.4 <small>全平台</small> <span aria-hidden="true">→</span></a>
+          <a class="hero-link" href="#update">先看这次更新 <span aria-hidden="true">↓</span></a>
         </div>
+        <p class="hero-meta">免费 · 无需登录 · 可离线 · v2.4「四时有果」</p>
+        <p class="hero-quick">
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-android.apk" data-asset="android" download>Android APK <span>1.9 MB</span></a>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-windows-x64.exe" data-asset="windows" download>Windows EXE <span>4.2 MB</span></a>
+          <a href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">网页版直接打开 <span>↗</span></a>
+        </p>
+      </div>
+      <p class="hero-vertical" aria-hidden="true">把四时，种在一屏里</p>
+      <p class="hero-scroll" aria-hidden="true">SCROLL TO READ · 向下 <span>↓</span></p>
+    </section>
 
-        <div class="hero-art" role="group" aria-label="风栖四时 v2.4 正式版画面：手机竖屏与桌面宽屏">
-          <div class="hero-halo" aria-hidden="true"></div>
-          <span class="hero-doodle hero-doodle--a" aria-hidden="true"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-          <span class="hero-doodle hero-doodle--b" aria-hidden="true"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-          <span class="hero-doodle hero-doodle--c" aria-hidden="true">✧</span>
+    <!-- ============================================================
+         01 · 四时有果 — v2.4 更新说明
+    ============================================================ -->
+    <section class="section update" id="update" aria-labelledby="update-title">
+      <div class="wrap">
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>01</span><span>四时有果</span><span>What’s new in v2.4</span></p>
+            <h2 id="update-title">这一版，<br><em>树上多了些小事。</em></h2>
+          </div>
+          <div class="chapter-side">
+            <p class="chapter-deck">从 v2.3 到 v2.4，没有推倒重来。我们让时钟长出了四季的果实，让收获有了自己的声音，也让树下的人和日子更活了一点。五个变化，一次说清。</p>
+            <p class="chapter-meta">v2.4 · 2026.12.29 · 更新说明</p>
+          </div>
+        </header>
 
-          <figure class="hero-card hero-card--spring">
-            <img src="assets/images/spring.jpg" width="648" height="1152" fetchpriority="high" decoding="async" alt="风栖四时 春景手机画面：粉色樱花树下，两个人与猫、狗、比熊围坐，时钟显示 15:20。">
+        <nav class="update-quick reveal" aria-label="本次更新快速跳转">
+          <a href="#u-timer"><span>01</span>四季计时环</a>
+          <a href="#u-harvest"><span>02</span>果实成熟音</a>
+          <a href="#u-daily"><span>03</span>树下日常</a>
+          <a href="#u-overcast"><span>04</span>阴天光影</a>
+          <a href="#u-mac"><span>05</span>Mac 桌面</a>
+        </nav>
+
+        <!-- 01 timer ring -->
+        <article class="update-item update-item--split reveal" id="u-timer" aria-labelledby="u-timer-title">
+          <figure class="update-figure">
+            <img src="assets/images/v24-actions.jpg" width="1152" height="740" loading="lazy" alt="风栖四时 v2.4 宽屏画面：苹果树、睡在树杈上的奶牛猫、树下读书的两个人与小动物，主时钟周围亮着四季计时环">
+            <figcaption><span>v2.4 · 夏 20:18</span>主时钟周围，亮起四季计时环</figcaption>
           </figure>
-          <figure class="hero-card hero-card--rain">
-            <img src="assets/images/rain.jpg" width="648" height="1152" decoding="async" alt="风栖四时 雨天手机画面：细雨落在草地上，蜂蜜色雏菊帐篷外燃着一堆小篝火，三只小动物和两个人挤在门口。">
-          </figure>
+          <div class="update-copy">
+            <p class="item-index"><span>01</span>计时环 <i>Timer ring</i></p>
+            <h3 id="u-timer-title">时间，不再只是一圈藤蔓。</h3>
+            <p>春露、夏天的蒲公英绒球、秋天的橡果与冬天的小雪球，沿着时钟依次亮起。小番茄走过时，新浮现的一颗会轻弹；已经亮起的点偶尔轻颤，随后静止。切换季节时，它们会渐渐换形。</p>
+            <ul class="update-points">
+              <li>春露 · 夏蒲公英 · 秋橡果 · 冬雪球</li>
+              <li>新点轻弹，已亮轻颤；暂停时停住</li>
+              <li>系统开启「减少动态效果」时不会抖动</li>
+              <li>设置里可关闭「计时环」，只看数字</li>
+            </ul>
+            <p class="fine-note">完成动画和提示音分别保留；关闭「提示音」即可静默收获。</p>
+          </div>
+        </article>
 
-          <figure class="hero-card hero-card--wide">
-            <div class="browser-bar" aria-hidden="true">
-              <span class="browser-dots"><i></i><i></i><i></i></span>
-              <span class="browser-title">风栖四时 · 桌面宽屏</span>
-              <span class="browser-ver">v2.4</span>
+        <!-- 02 harvest sound -->
+        <article class="update-item update-item--split update-item--flip reveal" id="u-harvest" aria-labelledby="u-harvest-title">
+          <div class="update-copy">
+            <p class="item-index"><span>02</span>果实成熟音 <i>The sound of harvest</i></p>
+            <h3 id="u-harvest-title">叶子轻响，果梗弹开，<br><em>果子落进编篮。</em></h3>
+            <p>收获声换成一组三段式的拟音：叶片先轻响，果梗弹开，果子落进编篮。最后一次轻落，正好接住弹起的番茄；约 2.7 秒。音效为原创拟音与程序合成的木质共鸣。</p>
+            <ul class="update-points">
+              <li>叶片轻响 → 果梗弹开 → 落进编篮</li>
+              <li>约 2.7 秒，最后一次轻落配合收获动画</li>
+              <li>专注开始 / 休息提示音与收获声分开</li>
+              <li>关闭「提示音」，即可静默收获</li>
+            </ul>
+            <p class="fine-note">完成动画与提示音彼此独立：可以只看番茄弹起，不打扰安静。</p>
+          </div>
+          <figure class="update-figure update-figure--phone">
+            <img src="assets/images/v24-harvest.jpg" width="390" height="844" loading="lazy" alt="风栖四时 v2.4：番茄 +1 今天第 1 颗，收获小番茄弹起">
+            <figcaption><span>v2.4 · 夏 15:20</span>番茄 +1，落进今天的第一颗收获</figcaption>
+          </figure>
+        </article>
+
+        <!-- 03 daily life -->
+        <article class="update-item update-item--daily reveal" id="u-daily" aria-labelledby="u-daily-title">
+          <div class="update-copy update-copy--wide">
+            <p class="item-index"><span>03</span>树下的日常 <i>Small moments</i></p>
+            <h3 id="u-daily-title">读书之外，<em>树下也多了些日常。</em></h3>
+            <div class="update-two-col">
+              <p>白天空闲时，两人会转头交谈、说笑，也会起身绕树散步。春天走进花丛凑近花朵；冬天在适合外出的积雪里，一人躺下划出雪天使，另一人挥手，雪痕慢慢淡去。</p>
+              <p>夏天轻点探头的兔子，它会竖耳弹起再钻回草里；熟苹果有机会轻轻落到女生头顶，两个人会作出反应。休息计时开始后，天气合适时，两人会拿出双色掌机。</p>
             </div>
-            <img src="assets/images/v24-actions.jpg" width="1152" height="740" decoding="async" alt="风栖四时 桌面宽屏画面：苹果树、睡在树杈上的奶牛猫、树下读书的两个人与小动物，主时钟周围亮着四季计时环。">
-          </figure>
-
-          <div class="hero-sticker" aria-hidden="true">
-            <span class="sticker-star"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-            <strong>v2.4</strong>
-            <small>正式版</small>
           </div>
-        </div>
-      </div>
+          <div class="daily-grid">
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-chat.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：两个人在夏天树下转头说笑">
+              <figcaption><span>夏天 · 说笑</span>白天的树下，会转头说笑</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-walk.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：秋日里两人起身绕树散步">
+              <figcaption><span>秋天 · 散步</span>起身，沿熟悉的小路走一圈</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-game.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：休息时两人一起玩双色掌机">
+              <figcaption><span>休息 · 双色掌机</span>天气合适，就一起玩一会儿</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-rabbit.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：两只小兔子从草丛探头">
+              <figcaption><span>夏天 · 兔子</span>轻点探头的小兔，它会竖耳弹起</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-apple.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：熟苹果从树上轻轻落下">
+              <figcaption><span>夏天 · 苹果</span>熟苹果轻轻碰一下头顶</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-blossom.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：春天两人走进花丛赏花">
+              <figcaption><span>春天 · 赏花</span>走进花丛，凑近花朵</figcaption>
+            </figure>
+            <figure class="daily-card">
+              <img src="assets/images/v24-daily-angel.jpg" width="720" height="823" loading="lazy" alt="风栖四时 v2.4 树下日常：冬天在雪地上躺下划出雪天使">
+              <figcaption><span>冬天 · 雪天使</span>躺着挥手，雪痕会慢慢淡去</figcaption>
+            </figure>
+            <div class="daily-note">
+              <span class="daily-note-mark" aria-hidden="true">✳</span>
+              <p>专注、恶劣天气、纯景与系统「减少动态效果」等状态会限制外出动作；纯景保留季节与天气。</p>
+              <small>小日子，在合适的时候自然发生。</small>
+            </div>
+          </div>
+        </article>
 
-      <div class="hero-wave" aria-hidden="true">
-        <svg viewBox="0 0 1440 96" preserveAspectRatio="none"><path d="M0 40C170 84 330 10 545 34c210 24 345 54 535 8 158-38 272-30 360-16v70H0Z" fill="currentColor"/></svg>
+        <!-- 04 overcast light -->
+        <article class="update-item update-item--overcast reveal" id="u-overcast" aria-labelledby="u-overcast-title">
+          <div class="overcast-top">
+            <div class="update-copy">
+              <p class="item-index"><span>04</span>阴天光影 <i>Overcast light</i></p>
+              <h3 id="u-overcast-title">同一片阴天，<em>换了一种画法。</em></h3>
+              <p>云层遮住阳光时，光影不再只靠一层灰。枝叶朝向与周围叶簇的遮挡，让树冠有了体积；树皮保留亮边和凹槽，树下的阴影更短、更柔。草叶的明暗，取决于草根位置、高度与叶片朝向。</p>
+              <ul class="update-points update-points--row">
+                <li>树冠遮挡</li>
+                <li>树皮亮边</li>
+                <li>草地漫射阴影</li>
+              </ul>
+              <p class="fine-note">风浪、弯曲与触摸草叶的计算，保持不变。</p>
+            </div>
+            <figure class="update-figure">
+              <img src="assets/images/v24-overcast.jpg" width="1152" height="740" loading="lazy" alt="风栖四时 v2.4：阴天树影与四季计时环">
+              <figcaption><span>v2.4 · 夏 15:10</span>云层之下，树冠有了体积</figcaption>
+            </figure>
+          </div>
+          <figure class="compare-figure">
+            <div class="compare-media">
+              <img src="assets/images/v24-overcast-compare.jpg" width="1000" height="490" loading="lazy" alt="风栖四时 v2.4 阴天光影对比：左侧为上一版，右侧为 v2.4">
+              <span class="compare-tag compare-tag--old">上一版</span>
+              <span class="compare-tag compare-tag--new">v2.4</span>
+            </div>
+            <figcaption><span>同一片夏季阴天</span>左侧上一版 · 右侧 v2.4 · 对比来自更新说明</figcaption>
+          </figure>
+        </article>
+
+        <!-- 05 Mac desktop -->
+        <article class="update-item update-item--mac reveal" id="u-mac" aria-labelledby="u-mac-title">
+          <span class="mac-word" aria-hidden="true">Finder</span>
+          <div class="update-copy update-copy--mac">
+            <p class="item-index"><span>05</span>Mac 桌面 <i>Desktop layer</i></p>
+            <h3 id="u-mac-title">把桌面，<br><em>还给 Finder。</em></h3>
+            <p>v2.4 改用 Electron 桌面窗口类型：关闭鼠标接收与主动聚焦。桌面图标可以交由 Finder 操作；要拨草、点兔子或调节天气，请回到主窗口——菜单栏「打开主窗口」，或 <span class="keys"><kbd>Control</kbd> + <kbd>Option</kbd> + <kbd>D</kbd></span>。</p>
+            <p class="fine-note fine-note--line">目前完成两架构归档、权限、符号链接、内置页面，以及窗口创建与返回逻辑的模拟检查；未签名、未公证，未在 Mac 实机运行。Finder 图标显示、拖拽与遮挡仍需在 Mac 确认。</p>
+          </div>
+        </article>
+
+        <div class="update-foot reveal">
+          <span>更新说明全文</span>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-release-notes.txt" data-asset="notes" download>v2.4 更新说明 <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/tag/v2.4" data-account="github-release">GitHub Release v2.4 <span aria-hidden="true">↗</span></a>
+          <a href="#download">下载 v2.4 <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
     </section>
 
     <!-- ============================================================
-         GALLERY
+         02 · 四季一隅 — gallery
     ============================================================ -->
     <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
       <div class="wrap">
-        <header class="section-head section-head--split reveal">
-          <div class="section-head-main">
-            <p class="kicker"><span class="kicker-no">01</span> A GLIMPSE OF FOUR SEASONS</p>
-            <h2 id="gallery-title">四季，都栖在<em>这一屏里。</em></h2>
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>02</span><span>四季一隅</span><span>A glimpse of four seasons</span></p>
+            <h2 id="gallery-title">四季，都栖在<br><em>这一屏里。</em></h2>
           </div>
-          <div class="section-head-side">
-            <p>樱花、绿荫、金色树冠和一场雪，各自有一盏光。顺手拨快或拨慢天色，让此刻的草地，跟上你的心情。</p>
-            <p class="source-note"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> 以下六张是四季与收获时分的代表画面；v2.4 的新变化见下方「四时有果」。早期版本只在「迭代手记」出现。</p>
+          <div class="chapter-side">
+            <p class="chapter-deck">樱花、绿荫、金色树冠和一场雪，各自有一盏光。顺手拨快或拨慢天色，让此刻的草地，跟上你的心情。</p>
+            <p class="chapter-meta">以下六张是四季与收获时分的代表画面；v2.4 的新变化见上一节「四时有果」。</p>
           </div>
         </header>
 
         <div class="gallery-grid">
-          <figure class="shot shot--spring reveal">
-            <div class="shot-frame">
-              <img src="assets/images/spring.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 春景竖屏画面：粉色樱花树冠下，两个人与猫、狗、比熊围坐，主时钟和 25 分钟番茄钟位于画面上方。">
-              <span class="shot-count" aria-hidden="true">01 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>春</span>樱花把草地叫醒</p>
-              <p class="shot-desc">轻点树冠、花瓣和猫狗，它们会回你一个小动作。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/spring.jpg" width="648" height="1152" loading="lazy" alt="风栖四时春天画面：盛开的樱花树与树下读书的两个人">
+            <figcaption><span class="g-num">01 / 06 · 春</span><h3>樱花把草地叫醒</h3><p>轻点树冠、花瓣和猫狗，它们会回你一个小动作。</p></figcaption>
           </figure>
-
-          <figure class="shot shot--grove reveal">
-            <div class="shot-frame">
-              <img src="assets/images/grove.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 夏景竖屏画面：浓绿树冠与草地，两个人、三只宠物和蝴蝶在树荫下。">
-              <span class="shot-count" aria-hidden="true">02 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>夏</span>风穿过一树浓荫</p>
-              <p class="shot-desc">白天小狗追蝴蝶，萤火虫要等入夜才出门。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/grove.jpg" width="648" height="1152" loading="lazy" alt="风栖四时夏天画面：绿色树冠、草地与树下乘凉的人和小动物">
+            <figcaption><span class="g-num">02 / 06 · 夏</span><h3>风穿过一树浓荫</h3><p>白天小狗追蝴蝶，萤火虫要等入夜才出门。</p></figcaption>
           </figure>
-
-          <figure class="shot shot--autumn reveal">
-            <div class="shot-frame">
-              <img src="assets/images/autumn.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 秋景竖屏画面：金橙色树冠与秋色草地，两个人与三只宠物围坐在树下，主时钟显示 15:20。">
-              <span class="shot-count" aria-hidden="true">03 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>秋</span>金色落满肩头</p>
-              <p class="shot-desc">季节一换，草地、光线和树冠一起变。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/autumn.jpg" width="648" height="1152" loading="lazy" alt="风栖四时秋天画面：金色树冠与暖橙色草地">
+            <figcaption><span class="g-num">03 / 06 · 秋</span><h3>金色落满肩头</h3><p>季节一换，草地、光线和树冠一起变。</p></figcaption>
           </figure>
-
-          <figure class="shot shot--winter reveal">
-            <div class="shot-frame">
-              <img src="assets/images/winter.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 冬景竖屏画面：积雪的树和蜂蜜色帐篷，两个人与三只宠物待在帐篷里，四周落着大雪。">
-              <span class="shot-count" aria-hidden="true">04 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>冬</span>雪把世界调成静音</p>
-              <p class="shot-desc">大雪天，两人和三只小家伙躲进雏菊帐篷。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/winter.jpg" width="648" height="1152" loading="lazy" alt="风栖四时冬天画面：落雪的树与白色草地">
+            <figcaption><span class="g-num">04 / 06 · 冬</span><h3>雪把世界调成静音</h3><p>大雪天，两人和三只小家伙躲进雏菊帐篷。</p></figcaption>
           </figure>
-
-          <figure class="shot shot--rain reveal">
-            <div class="shot-frame">
-              <img src="assets/images/rain.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 雨天竖屏画面：雨线落满草地，两人与三只小动物躲在蜂蜜色雏菊帐篷里，门前燃着小篝火。">
-              <span class="shot-count" aria-hidden="true">05 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>雨</span>帐篷里刚好有光</p>
-              <p class="shot-desc">门前篝火、斜斜的雨线，和一群挤在门口的小脸。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/rain.jpg" width="648" height="1152" loading="lazy" alt="风栖四时雨天画面：雨幕、雏菊帐篷与门前的篝火">
+            <figcaption><span class="g-num">05 / 06 · 雨</span><h3>帐篷里刚好有光</h3><p>门前篝火、斜斜的雨线，和一群挤在门口的小脸。</p></figcaption>
           </figure>
-
-          <figure class="shot shot--reward reveal">
-            <div class="shot-frame">
-              <img src="assets/images/reward.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 收获时刻竖屏画面：一只笑脸小番茄弹起，提示「番茄 +1 今日目标达成」，目标进度显示 3/3。">
-              <span class="shot-count" aria-hidden="true">06 / 06</span>
-              <span class="shot-tape" aria-hidden="true"></span>
-            </div>
-            <figcaption>
-              <p class="shot-title"><span>收获</span>小番茄弹起来啦</p>
-              <p class="shot-desc">完成一轮，它带着叶片和星星落进今日收获栏。</p>
-            </figcaption>
+          <figure class="g-card reveal">
+            <img src="assets/images/reward.jpg" width="648" height="1152" loading="lazy" alt="风栖四时收获画面：番茄 +1 与今天第 1 颗的提示">
+            <figcaption><span class="g-num">06 / 06 · 收获</span><h3>小番茄弹起来啦</h3><p>完成一轮，它带着叶片和星星落进今日收获栏。</p></figcaption>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         FEATURES
+         03 · 好玩之处 — small things
     ============================================================ -->
     <section class="section features" id="features" aria-labelledby="features-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span class="kicker-no">02</span> SMALL THINGS TO TOUCH &amp; KEEP</p>
-          <div class="section-head-row">
-            <h2 id="features-title">好玩的地方，<em>都藏在细处。</em></h2>
-            <p>不是把功能堆满屏幕，而是让每一次触碰都有回音：草会动，小动物会理你，雨落下来，帐篷外刚好有一小堆火。</p>
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>03</span><span>好玩之处</span><span>Small things to touch &amp; keep</span></p>
+            <h2 id="features-title">好玩的地方，<br><em>都藏在细处。</em></h2>
+          </div>
+          <div class="chapter-side">
+            <p class="chapter-deck">不是把功能堆满屏幕，而是让每一次触碰都有回音：草会动，小动物会理你，雨落下来，帐篷外刚好有一小堆火。</p>
           </div>
         </header>
 
-        <div class="feature-grid">
-          <!-- v2.4 四时有果 -->
-          <article class="feature feature--timer reveal" aria-labelledby="feature-v24-title">
-            <div class="feature-copy">
-              <div class="feature-top">
-                <span class="feature-no">NEW</span>
-                <span class="feature-tag">v2.4 · 四时有果</span>
-                <span class="new-chip">本次更新</span>
-              </div>
-              <h3 id="feature-v24-title">四时有果：<br>时间也会开花、结果。</h3>
-              <p>春露、夏天的蒲公英绒球、秋天的橡果、冬天的小雪球，沿着时钟依次亮起。小番茄走过时，新浮现的一颗会轻弹；已经亮起的点偶尔轻轻颤动。可在番茄钟设置里关闭「计时环」，只看数字。</p>
-              <p>收获声换成叶片轻响、果梗弹开、果子落进编篮——最后一次轻落，正好接住弹起的番茄。白天的树下也不再只有读书：两个人会转头说笑、绕树散步，休息时一起玩双色掌机；春天赏花，夏天被苹果轻碰头顶，冬天在雪地画雪天使。</p>
-              <ul class="chip-row" aria-label="v2.4 四时有果更新">
-                <li>四季计时环</li>
-                <li>计时环开关</li>
-                <li>果实成熟音</li>
-                <li>树下新日常</li>
-                <li>阴天光影</li>
-                <li>Mac 桌面层</li>
-              </ul>
-            </div>
-            <figure class="feature-wide">
-              <img src="assets/images/v24-overcast.jpg" width="1152" height="740" loading="lazy" decoding="async" alt="风栖四时 宽屏画面：阴天里树冠内外的明暗层次、树皮亮边与草地漫射阴影，树上挂着成熟的红苹果，时钟周围是四季计时环。">
-              <figcaption>v2.4 宽屏画面 · 阴天光影、树上果实与四季计时环</figcaption>
-            </figure>
+        <div class="features-grid">
+          <article class="feature reveal" aria-labelledby="feature-weather-title">
+            <figure class="feature-media"><img src="assets/images/time.jpg" width="648" height="1152" loading="lazy" alt="风栖四时时间盘界面：表盘、天色与十种天气"></figure>
+            <p class="feature-index"><span>01</span>四时 · 天气 · 时间盘</p>
+            <h3 id="feature-weather-title">四时与天气，<br>慢下来才看得见。</h3>
+            <p>春樱、夏荫、秋金、冬雪，每一季有自己的光。十种天气、七段时间，从清晨慢慢拨到深夜；也可以交给 Open-Meteo，用你愿意分享的位置或城市名，同步当地的天色。</p>
+            <p class="fine-note">天气同步完全可选；不选，也能离线把这一屏玩下去。</p>
           </article>
 
-          <!-- 01 四时与天气 -->
-          <article class="feature feature--weather reveal" aria-labelledby="feature-weather-title">
-            <div class="feature-copy">
-              <div class="feature-top">
-                <span class="feature-no">01</span>
-                <span class="feature-tag">四时 · 天气 · 时间盘</span>
-              </div>
-              <h3 id="feature-weather-title">四时与天气，<br>慢下来才看得见。</h3>
-              <p>春樱、夏荫、秋金、冬雪，每一季有自己的光。十种天气、七段时间，从清晨慢慢拨到深夜；也可以交给 Open-Meteo，用你愿意分享的位置或城市名，同步当地的天色。</p>
-              <ul class="ticks">
-                <li>四季 × 10 种天气 × 7 个时段</li>
-                <li>选位置、搜城市，或手动选天气</li>
-                <li>天气同步完全可选，离线也能用</li>
-              </ul>
-              <p class="feature-source">v2.4 重做了阴天光影：树冠内外的遮挡、树皮亮边和草地漫射的阴影，让灰天不再扁平；风浪、弯曲与触摸草叶保持不变。<a href="assets/images/v24-overcast-compare.jpg" target="_blank" rel="noopener noreferrer">看对比图（左旧 / 右新）</a></p>
-              <p class="feature-source">天气数据来自 <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>（免费非商业 API，CC BY 4.0）。</p>
+          <article class="feature reveal" aria-labelledby="feature-pets-title">
+            <div class="feature-media feature-pets" aria-label="风栖四时的小动物：奶牛猫、小狗和比熊">
+              <img src="assets/images/pet-cat.jpg" width="280" height="280" loading="lazy" alt="风栖四时的奶牛猫，睁着圆眼睛坐在草地上">
+              <img src="assets/images/pet-dog.jpg" width="280" height="280" loading="lazy" alt="风栖四时的小狗，戴着鼻头的一点白，坐在草地上">
+              <img src="assets/images/pet-pup.jpg" width="280" height="280" loading="lazy" alt="风栖四时的比熊，卷卷的白毛与黑眼睛">
             </div>
-            <figure class="feature-phone">
-              <img src="assets/images/time.jpg" width="648" height="1152" loading="lazy" decoding="async" alt="风栖四时 时间盘界面：半圆刻度盘指向 12:30，下方是清晨到深夜的七个时段、24 分钟场景一天和天气入口。">
-            </figure>
+            <p class="feature-index"><span>02</span>草地 · 小动物 · 树下日常</p>
+            <h3 id="feature-pets-title">草地会回手，<br>小动物也有自己的事。</h3>
+            <p>手指滑过，草叶会顺着让开。轻点树冠、书、苔石、花草，或者猫猫、小狗和比熊——它们各有各的小反应。夏天偶尔有两只小兔子从草里探头；入夜后，萤火虫和巡游的猫一起醒着。</p>
+            <p class="fine-note">想只看风景？点一下草地进入纯景模式：人和动物藏起来，树、花草、天气与时钟还在。</p>
           </article>
 
-          <!-- 02 草地与小动物 -->
-          <article class="feature feature--pets reveal" aria-labelledby="feature-pets-title">
-            <div class="feature-copy">
-              <div class="feature-top">
-                <span class="feature-no">02</span>
-                <span class="feature-tag">草地 · 小动物 · 树下日常</span>
-                <span class="new-chip">v2.4 新日常</span>
-              </div>
-              <h3 id="feature-pets-title">草地会回手，<br>小动物也有自己的事。</h3>
-              <p>手指滑过，草叶会顺着让开。轻点树冠、书、苔石、花草，或者猫猫、小狗和比熊——它们各有各的小反应。夏天偶尔有两只小兔子从草里探头；入夜后，萤火虫和巡游的猫一起醒着。</p>
-              <p>v2.4 里，树下两个人和小动物也更忙了一点：休息时天气合适，会拿出双色掌机一起玩；白天会转头说笑、起身绕树散步。春天会走进花丛赏花，冬天在适合外出的雪地里躺下划雪天使、留下会慢慢淡去的痕迹。夏天轻点探出草丛的兔子，它会竖耳弹起，再钻回草里；被熟苹果轻轻碰到头顶，也会有反应。</p>
-            </div>
-            <div class="pet-row" aria-label="三只小动物">
-              <figure class="pet">
-                <img src="assets/images/pet-cat.jpg" width="280" height="280" loading="lazy" decoding="async" alt="风栖四时里的小奶牛猫特写：黑棕与奶油色毛发，圆圆的大眼睛。">
-                <figcaption>小奶牛猫</figcaption>
-              </figure>
-              <figure class="pet">
-                <img src="assets/images/pet-dog.jpg" width="280" height="280" loading="lazy" decoding="async" alt="风栖四时里的小狗特写：橘白相间的长耳朵小狗，戴着橙色小帽。">
-                <figcaption>小狗</figcaption>
-              </figure>
-              <figure class="pet">
-                <img src="assets/images/pet-pup.jpg" width="280" height="280" loading="lazy" decoding="async" alt="风栖四时里的比熊特写：奶油白色卷毛、圆脸和粉色腮红。">
-                <figcaption>比熊</figcaption>
-              </figure>
-            </div>
-            <p class="feature-aside"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg> 想只看风景？点一下草地进入纯景模式：人和动物藏起来，树、花草、天气与时钟还在。</p>
+          <article class="feature reveal" aria-labelledby="feature-timer-title">
+            <figure class="feature-media"><img src="assets/images/timer-wide.jpg" width="1220" height="680" loading="lazy" alt="风栖四时番茄钟界面：主时钟、计时环与树下的小动物"></figure>
+            <p class="feature-index"><span>03</span>番茄钟 <span class="tag-new">v2.4 新升级</span></p>
+            <h3 id="feature-timer-title">一棵会跟着四季结果的番茄钟。</h3>
+            <p>专注时，小番茄沿着藤蔓进度慢慢往前；一轮走完，它会带着叶片和星星弹起来，落进今天的收获栏。每日目标、自动休息、自动专注、禅境，还有音乐 / 环境 / 人宠三路独立声音，都可以按自己的节奏开合。</p>
+            <p class="fine-note">v2.3 的「随时调整时长」还在：专注 1–120 分钟，休息 1–30 分钟；达到设定时长才计入收获。</p>
           </article>
 
-          <!-- 03 番茄钟 -->
-          <article class="feature feature--timer reveal" aria-labelledby="feature-timer-title">
-            <div class="feature-copy">
-              <div class="feature-top">
-                <span class="feature-no">03</span>
-                <span class="feature-tag">番茄钟</span>
-                <span class="new-chip">v2.4 新升级</span>
-              </div>
-              <h3 id="feature-timer-title">一棵会跟着四季结果的番茄钟。</h3>
-              <p>专注时，小番茄沿着藤蔓进度慢慢往前；一轮走完，它会带着叶片和星星弹起来，落进今天的收获栏。达成每日目标，会亮起一小片金色。</p>
-              <p>v2.4 把计时环做成了四季的果实：春露、夏蒲公英、秋橡果、冬雪球，沿着时钟依次亮起；已亮起的小点会偶尔轻颤，新浮现的小点会轻弹。也可以在番茄钟设置里关闭「计时环」，只看数字。</p>
-              <p>每日目标、自动休息、自动专注、禅境，还有音乐 / 环境 / 人宠三路独立声音，都可以按自己的节奏开合。</p>
-
-              <div class="timer-callout">
-                <p class="callout-label"><svg class="icon" aria-hidden="true"><use href="#i-timer"></use></svg> v2.4 · 四时有果</p>
-                <p>收获的声音也重新做了：叶片轻响、果梗弹开、果子落进编篮，约 2.7 秒；最后一次轻落接住收获动画。提示音可以单独关闭。</p>
-                <p class="callout-small">v2.3 的「随时调整时长」还在：专注与休息中都能改，已用时间与暂停状态会保留。专注 1–120 分钟，休息 1–30 分钟；达到设定时长才计入收获。</p>
-              </div>
-
-              <ul class="chip-row" aria-label="番茄钟功能">
-                <li>四季计时环</li>
-                <li>计时环开关</li>
-                <li>果实成熟音</li>
-                <li>随时调整时长</li>
-                <li>番茄弹起</li>
-                <li>每日目标</li>
-                <li>自动衔接</li>
-                <li>禅境</li>
-                <li>三路声音</li>
-              </ul>
-            </div>
-            <figure class="feature-wide">
-              <img src="assets/images/timer-dialog-wide.jpg" width="1220" height="680" loading="lazy" decoding="async" alt="风栖四时 宽屏番茄钟设置面板：专注 25 分钟、休息 5 分钟，滑动刻度、今日目标 3 颗，以及自动休息与自动专注开关。">
-              <figcaption>v2.4 宽屏画面 · 调整时长、每日目标与自动衔接设置</figcaption>
-            </figure>
-          </article>
-
-          <!-- 04 雨帐 -->
-          <article class="feature feature--rain reveal" aria-labelledby="feature-rain-title">
-            <figure class="feature-wide">
-              <img src="assets/images/rain-wide.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="风栖四时 宽屏天气画面：雏菊帐篷里亮着暖灯，两个人和小动物在檐下，门前燃着篝火，主时钟显示 08:23。">
-              <figcaption>v2.4 宽屏画面 · 雏菊帐篷、暖灯与门前篝火</figcaption>
-            </figure>
-            <div class="feature-copy">
-              <div class="feature-top">
-                <span class="feature-no">04</span>
-                <span class="feature-tag">雨帐 · 小剧场</span>
-              </div>
-              <h3 id="feature-rain-title">雨落下来，<br>帐篷里刚好有光。</h3>
-              <p>大雨、雷雨和暴雪时，两人躲进蜂蜜色的雏菊帐篷，小动物挤在檐下，门前的篝火把水汽照出一圈暖色。细雨里，也可以撑一把油纸伞。</p>
-              <p>从黄雨披、油纸伞，到这顶缝着补丁、挂着小旗、立柱歪歪扭扭的帐篷——这是被改得最久的一处，也是 v2.4 里仍然最想让你看一眼的角落。</p>
-              <ul class="chip-row" aria-label="雨帐相关">
-                <li>大雨 · 雷雨 · 暴雪</li>
-                <li>雏菊帐篷</li>
-                <li>门前篝火</li>
-                <li>细雨油纸伞</li>
-              </ul>
-            </div>
+          <article class="feature reveal" aria-labelledby="feature-rain-title">
+            <figure class="feature-media"><img src="assets/images/rain-wide.jpg" width="1280" height="720" loading="lazy" alt="风栖四时雨帐画面：雏菊帐篷、暖灯与门前的篝火"></figure>
+            <p class="feature-index"><span>04</span>雨帐 · 小剧场</p>
+            <h3 id="feature-rain-title">雨落下来，<br>帐篷里刚好有光。</h3>
+            <p>大雨、雷雨和暴雪时，两人躲进蜂蜜色的雏菊帐篷，小动物挤在檐下，门前的篝火把水汽照出一圈暖色。细雨里，也可以撑一把油纸伞。</p>
+            <p class="fine-note">从黄雨披、油纸伞，到缝着补丁、挂着小旗的雏菊帐篷——这是被改得最久的一处。</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         STORY
+         04 · 迭代手记 — story
     ============================================================ -->
-    <section class="story" id="story" aria-labelledby="story-title">
-      <div class="story-sky" aria-hidden="true">
-        <span class="story-star story-star--a"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="story-star story-star--b"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="story-star story-star--c">✧</span>
-        <span class="story-star story-star--d"><svg class="icon icon--solid"><use href="#i-star"></use></svg></span>
-        <span class="story-orbit"></span>
-      </div>
-
+    <section class="section story" id="story" aria-labelledby="story-title">
       <div class="wrap">
-        <header class="section-head section-head--dark reveal">
-          <p class="kicker kicker--gold"><span class="kicker-no">03</span> MADE SLOWLY, TOGETHER</p>
-          <div class="section-head-row">
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>04</span><span>迭代手记</span><span>Made slowly, together</span></p>
             <h2 id="story-title">不是一次做完的，<br><em>是十一个版本慢慢长出来的。</em></h2>
-            <p>从 v1.4 到 v2.4，没有一步到位的魔法。只有一次次把「差一点」改到「对了」：人提想法、挑毛病，AI 写代码、跑检查，再一起重新看画面。</p>
+          </div>
+          <div class="chapter-side">
+            <p class="chapter-deck">从 v1.4 到 v2.4，没有一步到位的魔法。只有一次次把「差一点」改到「对了」：人提想法、挑毛病，AI 写代码、跑检查，再一起重新看画面。</p>
           </div>
         </header>
 
-        <div class="story-grid">
-          <article class="story-card reveal">
-            <span class="story-no">01 <i aria-hidden="true">/</i> 时钟</span>
-            <h3>旧时钟 <span class="story-arrow" aria-hidden="true">→</span> 藤蔓环</h3>
+        <div class="story-notes reveal">
+          <div class="story-note">
+            <span class="story-no">01 / 时钟</span>
+            <h3>旧时钟 → 藤蔓环</h3>
             <p>最早只是一只简简单单的大数字。后来，时间长出藤蔓、花叶和一枚会睁眼的小番茄。现在，进度、收获与目标，都长在同一根藤上。</p>
-            <p class="story-foot">从「看时间」，到「看它长大」。</p>
-          </article>
-
-          <article class="story-card reveal">
-            <span class="story-no">02 <i aria-hidden="true">/</i> 雨帐</span>
-            <h3>黄雨披 <span class="story-arrow" aria-hidden="true">→</span> 雏菊帐篷</h3>
-            <p>最初下雨，只有一件小小的黄雨披；后来撑过油纸伞，也试过别的帐篷。最后才留下这顶蜂蜜色雏菊帐篷、歪歪的门柱，和门前一小堆发光的火。</p>
-            <p class="story-foot">被改得最久，也被看得最久。</p>
-          </article>
-
-          <article class="story-card reveal">
-            <span class="story-no">03 <i aria-hidden="true">/</i> 一起</span>
-            <h3>人 <span class="story-arrow" aria-hidden="true">↔</span> AI 来回改</h3>
-            <p>人负责说「哪里还不对」：雨不够像雨、帐篷压到脸、兔子看着假、番茄还不会弹；AI 负责写代码、搭场景、做验证，也有 AI 审查员从画面和体验上挑刺。</p>
-            <p class="story-foot">十一版迭代，就是这么磨出来的。</p>
-          </article>
-        </div>
-
-        <div class="version-path reveal" aria-label="从 v1.4 到 v2.4 的十一个版本">
-          <div class="version-path-head">
-            <span>v1.4</span>
-            <span class="version-path-line"><i aria-hidden="true"></i></span>
-            <span>v2.4</span>
           </div>
-          <ol class="version-list">
-            <li><span class="v-tag">v1.4</span><strong>时间开始流淌</strong></li>
-            <li><span class="v-tag">v1.5</span><strong>专注与禅境</strong></li>
-            <li><span class="v-tag">v1.6</span><strong>天气与弧盘</strong></li>
-            <li><span class="v-tag">v1.7</span><strong>半圆时间轮盘</strong></li>
-            <li><span class="v-tag">v1.8</span><strong>时间盘的手感</strong></li>
-            <li><span class="v-tag">v1.9</span><strong>每日目标与进度环</strong></li>
-            <li><span class="v-tag">v2.0</span><strong>逐帧生长的环</strong></li>
-            <li><span class="v-tag">v2.1</span><strong>藤蔓新时钟与雨幕</strong></li>
-            <li><span class="v-tag">v2.2</span><strong>收获时刻</strong></li>
-            <li><span class="v-tag">v2.3</span><strong>随时调整时长</strong></li>
-            <li><span class="v-tag">v2.4</span><strong>四时有果</strong></li>
-          </ol>
-          <p class="version-note">v2.4 不是终点，只是现在这一版刚好可以交给你。</p>
+          <div class="story-note">
+            <span class="story-no">02 / 雨帐</span>
+            <h3>黄雨披 → 雏菊帐篷</h3>
+            <p>最初下雨，只有一件小小的黄雨披；后来撑过油纸伞，也试过别的帐篷。最后才留下这顶蜂蜜色雏菊帐篷、歪歪的门柱，和门前一小堆发光的火。</p>
+          </div>
+          <div class="story-note">
+            <span class="story-no">03 / 一起</span>
+            <h3>人 ↔ AI 来回改</h3>
+            <p>人负责说「哪里还不对」：雨不够像雨、帐篷压到脸、兔子看着假、番茄还不会弹；AI 负责写代码、搭场景、做验证，也有 AI 审查员从画面和体验上挑刺。</p>
+          </div>
         </div>
 
-        <div class="early reveal" aria-labelledby="early-title">
+        <div class="versions reveal" aria-label="十一个版本">
+          <div class="ver"><span>v1.4</span><b>时间开始流淌</b></div>
+          <div class="ver"><span>v1.5</span><b>专注与禅境</b></div>
+          <div class="ver"><span>v1.6</span><b>天气与弧盘</b></div>
+          <div class="ver"><span>v1.7</span><b>半圆时间轮盘</b></div>
+          <div class="ver"><span>v1.8</span><b>时间盘的手感</b></div>
+          <div class="ver"><span>v1.9</span><b>每日目标与进度环</b></div>
+          <div class="ver"><span>v2.0</span><b>逐帧生长的环</b></div>
+          <div class="ver"><span>v2.1</span><b>藤蔓新时钟与雨幕</b></div>
+          <div class="ver"><span>v2.2</span><b>收获时刻</b></div>
+          <div class="ver"><span>v2.3</span><b>随时调整时长</b></div>
+          <div class="ver ver--now"><span>v2.4</span><b>四时有果</b></div>
+        </div>
+
+        <p class="story-line reveal">v2.4 不是终点，只是现在这一版刚好可以交给你。</p>
+
+        <div class="early reveal">
+          <p class="early-label">FROM THE ARCHIVE</p>
           <div class="early-head">
-            <div>
-              <p class="kicker kicker--gold"><span class="early-dot" aria-hidden="true"></span> FROM THE ARCHIVE</p>
-              <h3 id="early-title">走过的样子，也值得留一格。</h3>
-            </div>
-            <p>下面四张是<b>早期版本</b>的画面，<b>不是当前 v2.4</b>。把旧样子放在这里，是提醒我们：现在这一屏，不是一天长成的。</p>
+            <h3>走过的样子，也值得留一格。</h3>
+            <p>下面四张是早期版本的画面，不是当前 v2.4。把旧样子放在这里，是提醒我们：现在这一屏，不是一天长成的。</p>
           </div>
           <div class="early-grid">
-            <figure class="early-item">
-              <div class="early-media">
-                <img src="assets/images/early-v1.4.jpg" width="390" height="792" loading="lazy" decoding="async" alt="v1.4 早期版本画面（非当前版本）：旧时的桌面式界面、旧时钟与时间流面板，背景是简朴的草地与树。">
-                <span class="early-badge">早期版本</span>
-              </div>
-              <figcaption><span>v1.4</span>时间流与旧时钟</figcaption>
-            </figure>
-            <figure class="early-item">
-              <div class="early-media">
-                <img src="assets/images/early-v1.8.jpg" width="390" height="792" loading="lazy" decoding="async" alt="v1.8 早期版本画面（非当前版本）：绿色树下的旧界面，主时钟显示 19:39，尚未有现在的雏菊帐篷与新番茄环。">
-                <span class="early-badge">早期版本</span>
-              </div>
-              <figcaption><span>v1.8</span>时间盘与三路声音</figcaption>
-            </figure>
-            <figure class="early-item">
-              <div class="early-media">
-                <img src="assets/images/early-v2.0.jpg" width="390" height="792" loading="lazy" decoding="async" alt="v2.0 早期版本画面（非当前版本）：绿色草地与树下人物，旧式进度环还未变成藤蔓，主时钟显示 22:45。">
-                <span class="early-badge">早期版本</span>
-              </div>
-              <figcaption><span>v2.0</span>逐帧进度环</figcaption>
-            </figure>
-            <figure class="early-item early-item--wide">
-              <div class="early-media">
-                <img src="assets/images/early-v2.1.jpg" width="772" height="436" loading="lazy" decoding="async" alt="v2.1 到 v2.2 改版前的早期画面（非当前版本）：旧时钟 19:13 与手绘进度环，旁边有小猫图标。">
-                <span class="early-badge">早期版本</span>
-              </div>
-              <figcaption><span>v2.1 → v2.2</span>改版前的旧时钟</figcaption>
-            </figure>
+            <figure><img src="assets/images/early-v1.4.jpg" width="390" height="792" loading="lazy" alt="风栖四时早期版本 v1.4 画面：时间流与旧时钟"><figcaption><span>早期版本 · v1.4</span>时间流与旧时钟</figcaption></figure>
+            <figure><img src="assets/images/early-v1.8.jpg" width="390" height="792" loading="lazy" alt="风栖四时早期版本 v1.8 画面：时间盘与三路声音"><figcaption><span>早期版本 · v1.8</span>时间盘与三路声音</figcaption></figure>
+            <figure><img src="assets/images/early-v2.0.jpg" width="390" height="792" loading="lazy" alt="风栖四时早期版本 v2.0 画面：逐帧进度环"><figcaption><span>早期版本 · v2.0</span>逐帧进度环</figcaption></figure>
+            <figure><img src="assets/images/early-v2.1.jpg" width="772" height="436" loading="lazy" alt="风栖四时早期版本 v2.1 → v2.2 画面：改版前的旧时钟"><figcaption><span>早期版本 · v2.1 → v2.2</span>改版前的旧时钟</figcaption></figure>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         DOWNLOAD
+         05 · 下载 — download
     ============================================================ -->
     <section class="section download" id="download" aria-labelledby="download-title">
       <div class="wrap">
-        <header class="section-head section-head--split reveal">
-          <div class="section-head-main">
-            <p class="kicker"><span class="kicker-no">04</span> TAKE A SEASON HOME</p>
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>05</span><span>下载</span><span>Take a season home</span></p>
             <h2 id="download-title">把这一屏，<br><em>带回桌面和口袋。</em></h2>
           </div>
-          <div class="section-head-side">
-            <p>免费下载，不用注册。安装包、网页单文件、完整平台包与校验清单都收在 GitHub Releases 这一页。</p>
-            <p class="source-note source-note--plain"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> 所有附件均为 v2.4 正式版；复制出的 ASCII 文件名与原包逐字节一致。</p>
+          <div class="chapter-side">
+            <p class="chapter-deck">免费下载，不用注册。安装包、网页单文件、完整平台包与校验清单，都收在 GitHub Releases 这一页。</p>
+            <p class="chapter-meta">所有附件均为 v2.4 正式版；复制出的 ASCII 文件名与原包逐字节一致。</p>
           </div>
         </header>
 
@@ -597,143 +487,112 @@
           </div>
         </div>
 
-        <div class="channel-grid">
-          <article class="channel channel--github reveal" aria-labelledby="channel-github-title">
-            <div class="channel-top">
-              <span class="channel-pill">主渠道 · 全平台</span>
-              <span class="channel-glyph" aria-hidden="true"><svg class="icon"><use href="#i-download"></use></svg></span>
-            </div>
-            <h3 id="channel-github-title">GitHub Releases</h3>
-            <p class="channel-desc">Android、Windows、网页单文件、macOS、iPhone 工程与锁屏图，以及校验清单，都收在这一页。</p>
-            <p class="channel-path"><span class="channel-path-dot" aria-hidden="true"></span><code data-repo-label>github.com/YOUR_GITHUB_USER/fengqi-sishi</code></p>
-            <a class="btn btn--sun channel-btn" href="#download" data-account="github-release">
-              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-              <span>前往 GitHub Releases · v2.4</span>
-              <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
-            </a>
-            <ul class="channel-points">
-              <li>完整平台包、先读我、更新说明与 SHA256 清单</li>
-              <li>想核对文件，或要 macOS / iPhone 工程时，首选这里</li>
-            </ul>
-          </article>
-
-          <article class="channel channel--itch reveal" id="itch-channel" aria-labelledby="channel-itch-title">
-            <div class="channel-top">
-              <span class="channel-pill channel-pill--warm">副渠道 · 免费下载 / 在线试玩</span>
-              <span class="channel-glyph" aria-hidden="true"><svg class="icon"><use href="#i-gamepad"></use></svg></span>
-            </div>
-            <h3 id="channel-itch-title">itch.io</h3>
-            <p class="channel-desc">Windows、Android 与 HTML5 包集中在这里。如果 itch 页面已开启 HTML5 并通过验证，可以直接在页面里试玩；否则下载同一个包也一样能玩。</p>
-            <p class="channel-path channel-path--dark"><span class="channel-path-dot" aria-hidden="true"></span><code data-itch-label>YOUR_ITCH_USER.itch.io/fengqi-sishi</code></p>
-            <a class="btn btn--forest channel-btn" href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">
-              <svg class="icon" aria-hidden="true"><use href="#i-gamepad"></use></svg>
-              <span>itch.io 免费下载 / 在线试玩</span>
-              <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
-            </a>
-            <p class="channel-footnote"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> HTML5 内嵌试玩尚未在 itch 实测。若加载或全屏受限：直接下 <a href="#platform-android">APK</a> / <a href="#platform-windows">EXE</a>，或回到本站「网页版直接打开」。完整 mac / iPhone 包请去 GitHub。</p>
-          </article>
+        <div class="release-card reveal">
+          <div>
+            <p class="release-kicker">主渠道 · 全平台</p>
+            <h3><span class="release-no">R</span>GitHub Releases <em>v2.4</em></h3>
+            <p class="release-desc">Android、Windows、网页单文件、macOS、iPhone 工程与锁屏图，以及校验清单，都收在这一页。也可以从 <a href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">网页版直接打开</a>，或在下方按设备下载。</p>
+            <p class="release-repo"><span aria-hidden="true">↳</span> <code data-repo-label>github.com/Jiangzhao233/fengqi-sishi</code></p>
+          </div>
+          <div class="release-action">
+            <a class="btn btn--sun" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/tag/v2.4" data-account="github-release">前往 GitHub Releases · v2.4 <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+            <p>完整平台包、先读我、更新说明与 SHA256 清单</p>
+          </div>
         </div>
 
         <div class="download-block-head reveal">
-          <div>
-            <p class="sub-kicker">PLATFORM DOWNLOADS</p>
-            <h3>按你的设备来拿</h3>
-          </div>
-          <p>下面列的是 GitHub Release 附件名；配置账号后，按钮会直接指向对应附件。大小按 1 MB = 1,000,000 bytes 显示。</p>
+          <p class="sub-kicker">PLATFORM DOWNLOADS</p>
+          <h3>按你的设备来拿</h3>
+          <p>下面列的是 GitHub Release 附件名；按钮会直接指向对应附件。大小按 1 MB = 1,000,000 bytes 显示。</p>
         </div>
 
-        <div class="platform-grid">
-          <article class="platform-card reveal" id="platform-android" aria-labelledby="dl-android-title">
-            <div class="platform-head">
-              <span class="platform-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
-              <div class="platform-title"><span class="platform-kicker">ANDROID</span><h3 id="dl-android-title">Android APK</h3></div>
+        <div class="dl-grid">
+          <article class="dl-card reveal" id="platform-android" aria-labelledby="dl-android-title">
+            <div class="dl-head">
+              <div><span class="platform-kicker">ANDROID</span><h3 id="dl-android-title">Android APK</h3></div>
               <span class="status-tag status-tag--ok">签名 / 对齐校验通过</span>
             </div>
             <p class="platform-req">Android 8.0+ · 支持 WebGL 2 的系统 WebView</p>
             <p class="platform-desc">支持手动横竖屏；动态壁纸可跟随应用，也可单独自选场景。版本号 24 / versionName 2.4，与 v2.3 使用同一签名证书。</p>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">APK</span><code>fengqi-sishi-v2.4-android.apk</code><span class="file-size">1.9 MB</span></div>
-              <a class="file-btn" href="downloads/fengqi-sishi-v2.4-android.apk" data-asset="android" download>下载 APK <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-android.apk" data-asset="android" download>下载 APK <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <p class="platform-note"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> 待补：Android 真机安装与运行实测。安装时需允许「安装未知应用」。</p>
           </article>
 
-          <article class="platform-card reveal" id="platform-windows" aria-labelledby="dl-windows-title">
-            <div class="platform-head">
-              <span class="platform-icon" aria-hidden="true"><svg class="icon"><use href="#i-windows"></use></svg></span>
-              <div class="platform-title"><span class="platform-kicker">WINDOWS</span><h3 id="dl-windows-title">Windows x64</h3></div>
+          <article class="dl-card reveal" id="platform-windows" aria-labelledby="dl-windows-title">
+            <div class="dl-head">
+              <div><span class="platform-kicker">WINDOWS</span><h3 id="dl-windows-title">Windows x64</h3></div>
               <span class="status-tag status-tag--ok">主窗口 / 桌面 / 竖屏自检通过</span>
             </div>
             <p class="platform-req">Windows 10 / 11 x64 · Microsoft WebView2 Runtime</p>
             <p class="platform-desc">单文件 exe，内嵌完整页面；随包保留 WebView2 的 LICENSE / NOTICE。未做代码签名，首次运行可能遇到 SmartScreen。v2.4 的计时环、果实成熟音、树下日常和阴天光影都在这里。</p>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">EXE</span><code>fengqi-sishi-v2.4-windows-x64.exe</code><span class="file-size">4.2 MB</span></div>
-              <a class="file-btn" href="downloads/fengqi-sishi-v2.4-windows-x64.exe" data-asset="windows" download>下载 EXE <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-windows-x64.exe" data-asset="windows" download>下载 EXE <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
-            <p class="platform-support"><a href="downloads/fengqi-sishi-v2.4-windows-LICENSE.txt" data-asset="windows-license" download>Windows LICENSE.txt</a><span aria-hidden="true">·</span><a href="downloads/fengqi-sishi-v2.4-windows-NOTICE.txt" data-asset="windows-notice" download>NOTICE.txt</a></p>
+            <p class="platform-support"><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-windows-LICENSE.txt" data-asset="windows-license" download>Windows LICENSE.txt</a><span aria-hidden="true">·</span><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-windows-NOTICE.txt" data-asset="windows-notice" download>NOTICE.txt</a></p>
             <p class="platform-note"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> 升级前先从系统托盘退出旧版；SmartScreen 提示时可选「更多信息 → 仍要运行」。</p>
           </article>
 
-          <article class="platform-card platform-card--wide reveal" id="platform-web" aria-labelledby="dl-web-title">
-            <div class="platform-head">
-              <span class="platform-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"></use></svg></span>
-              <div class="platform-title"><span class="platform-kicker">WEB · SINGLE FILE</span><h3 id="dl-web-title">网页单文件版</h3></div>
+          <article class="dl-card dl-card--wide reveal" id="platform-web" aria-labelledby="dl-web-title">
+            <div class="dl-head">
+              <div><span class="platform-kicker">WEB · SINGLE FILE</span><h3 id="dl-web-title">网页单文件版</h3></div>
               <span class="status-tag status-tag--ok">单文件 · 可离线</span>
             </div>
-            <div class="platform-wide-body">
+            <div class="dl-wide-body">
               <div>
                 <p class="platform-req">支持 WebGL 2 的现代浏览器 · 手机 / 平板 / 电脑</p>
                 <p class="platform-desc">一个 HTML 文件就是完整应用，图片、声音与字体都在里面。双击用浏览器打开即可离线使用；只有启用当地天气同步时才需要联网。也可以直接打开本站内的同一份文件。</p>
                 <p class="platform-note"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> 别用会禁用脚本的文件预览器打开；如果在聊天软件里点开没有反应，请换浏览器或下载后再开。</p>
               </div>
-              <div class="platform-wide-actions">
+              <div class="dl-wide-actions">
                 <a class="file-btn file-btn--solid" href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">直接打开网页版 <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
                 <div class="file-row file-row--stack">
                   <div class="file-meta"><span class="file-label">HTML</span><code>fengqi-sishi-v2.4-web.html</code><span class="file-size">3.1 MB</span></div>
-                  <a class="file-btn" href="downloads/fengqi-sishi-v2.4-web.html" data-asset="web" download>下载 HTML <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+                  <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-web.html" data-asset="web" download>下载 HTML <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
                 </div>
               </div>
             </div>
           </article>
 
-          <article class="platform-card reveal" id="platform-mac" aria-labelledby="dl-mac-title">
-            <div class="platform-head">
-              <span class="platform-icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop"></use></svg></span>
-              <div class="platform-title"><span class="platform-kicker">MACOS</span><h3 id="dl-mac-title">macOS 应用</h3></div>
+          <article class="dl-card reveal" id="platform-mac" aria-labelledby="dl-mac-title">
+            <div class="dl-head">
+              <div><span class="platform-kicker">MACOS</span><h3 id="dl-mac-title">macOS 应用</h3></div>
               <span class="status-tag status-tag--warn">未签名 · 未公证</span>
             </div>
             <p class="platform-req">Apple 芯片 / Intel 两个架构，按芯片选择 ZIP</p>
-            <p class="platform-desc">解压得到 .app。v2.4 改用原生桌面层：桌面图标交给 Finder，鼠标操作也留给 Finder；要拨草、点兔子或调节天气，请从菜单栏或 Control + Option + D 返回主窗口。两个包均已校验架构、可执行权限、符号链接与内置页面；尚未在 Mac 实机运行。</p>
+            <p class="platform-desc">解压得到 .app。v2.4 改用 Electron 桌面窗口类型：不接住鼠标，也不主动抢焦点；桌面图标交给 Finder。要拨草、点兔子或调节天气，请从菜单栏「打开主窗口」或 Control + Option + D 返回主窗口。两个包均已校验架构、可执行权限、符号链接与内置页面；尚未在 Mac 实机运行。</p>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">ZIP</span><code>fengqi-sishi-v2.4-macos-apple-silicon.zip</code><span class="file-size">100.7 MB</span></div>
-              <a class="file-btn" href="../风栖四时-v2.4/macOS/风栖四时-macOS-Apple芯片.zip" data-asset="mac-apple" download>Apple 芯片 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-macos-apple-silicon.zip" data-asset="mac-apple" download>Apple 芯片 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">ZIP</span><code>fengqi-sishi-v2.4-macos-intel.zip</code><span class="file-size">105.3 MB</span></div>
-              <a class="file-btn" href="../风栖四时-v2.4/macOS/风栖四时-macOS-Intel.zip" data-asset="mac-intel" download>Intel <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-macos-intel.zip" data-asset="mac-intel" download>Intel <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <p class="platform-note"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> Gatekeeper 可能拦截：在「系统设置 → 隐私与安全性」允许，或尝试右键「打开」。桌面图标显示、拖拽与遮挡是否已彻底解决，仍需在 Mac 实机确认。</p>
           </article>
 
-          <article class="platform-card reveal" id="platform-iphone" aria-labelledby="dl-iphone-title">
-            <div class="platform-head">
-              <span class="platform-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
-              <div class="platform-title"><span class="platform-kicker">IPHONE</span><h3 id="dl-iphone-title">iPhone · 工程 / PWA / 锁屏</h3></div>
+          <article class="dl-card reveal" id="platform-iphone" aria-labelledby="dl-iphone-title">
+            <div class="dl-head">
+              <div><span class="platform-kicker">IPHONE</span><h3 id="dl-iphone-title">iPhone · 工程 / PWA / 锁屏</h3></div>
               <span class="status-tag status-tag--plain">无签名 IPA</span>
             </div>
             <p class="platform-req">Xcode 工程需 Mac；PWA 需 HTTPS 静态主机</p>
             <p class="platform-desc">没有可直接安装的签名 IPA。可自行用 Xcode 编译工程，或把主屏幕 PWA 网页版部署到 HTTPS，也可以只取四季静态锁屏图。</p>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">ZIP</span><code>fengqi-sishi-v2.4-iphone-xcode.zip</code><span class="file-size">12.0 MB</span></div>
-              <a class="file-btn" href="../风栖四时-v2.4/iPhone/风栖四时-Xcode工程.zip" data-asset="iphone-xcode" download>Xcode 工程 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-iphone-xcode.zip" data-asset="iphone-xcode" download>Xcode 工程 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">PWA</span><code>fengqi-sishi-v2.4-iphone-pwa.zip</code><span class="file-size">1.9 MB</span></div>
-              <a class="file-btn" href="downloads/fengqi-sishi-v2.4-iphone-pwa.zip" data-asset="iphone-pwa" download>主屏幕网页版 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-iphone-pwa.zip" data-asset="iphone-pwa" download>主屏幕网页版 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <div class="file-row">
               <div class="file-meta"><span class="file-label">JPG</span><code>fengqi-sishi-v2.4-iphone-lockscreens.zip</code><span class="file-size">3.8 MB</span></div>
-              <a class="file-btn" href="downloads/fengqi-sishi-v2.4-iphone-lockscreens.zip" data-asset="iphone-locks" download>四季锁屏 ×4 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
+              <a class="file-btn" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-iphone-lockscreens.zip" data-asset="iphone-locks" download>四季锁屏 ×4 <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a>
             </div>
             <p class="platform-note"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> 未提供签名 IPA、未真机运行。Xcode 工程供 Mac 上自备团队签名；锁屏是静态 JPG，不是实况照片。</p>
           </article>
@@ -741,9 +600,9 @@
 
         <div class="download-docs reveal" aria-label="说明与校验文件">
           <span class="download-docs-label"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg> 一起带走</span>
-          <a href="downloads/fengqi-sishi-v2.4-readme-zh.txt" data-asset="readme" download>先读我 · 中文说明 <span>README</span></a>
-          <a href="downloads/fengqi-sishi-v2.4-release-notes.txt" data-asset="notes" download>更新说明 v2.4 <span>NOTES</span></a>
-          <a href="downloads/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>SHA256 校验清单 <span>SUMS</span></a>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-readme-zh.txt" data-asset="readme" download>先读我 · 中文说明 <span>README</span></a>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-release-notes.txt" data-asset="notes" download>更新说明 v2.4 <span>NOTES</span></a>
+          <a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>SHA256 校验清单 <span>SUMS</span></a>
           <a href="THIRD-PARTY-NOTICES.md">第三方声明 <span>NOTICES</span></a>
         </div>
 
@@ -761,98 +620,84 @@
               <div><span>网页单文件 HTML</span><code>a5d90e90ba2d201d5f9a1edd5bd3c66c6286aeacc8c2b67781a129f224b23761</code></div>
             </div>
             <p class="hash-howto">Windows PowerShell：<code>Get-FileHash .\fengqi-sishi-v2.4-windows-x64.exe -Algorithm SHA256</code><br>macOS / Linux：<code>shasum -a 256 fengqi-sishi-v2.4-web.html</code> 或 <code>sha256sum -c fengqi-sishi-v2.4-SHA256SUMS.txt</code>（在全部附件同目录运行）。</p>
-            <p class="hash-foot"><a href="downloads/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>下载完整 SHA256SUMS.txt <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></p>
+            <p class="hash-foot"><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>下载完整 SHA256SUMS.txt <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></a></p>
           </div>
         </details>
       </div>
     </section>
 
     <!-- ============================================================
-         INSTALL & STATUS
+         06 · 安装与状态 — install & status
     ============================================================ -->
     <section class="section install" id="install" aria-labelledby="install-title">
       <div class="wrap">
-        <header class="section-head section-head--split reveal">
-          <div class="section-head-main">
-            <p class="kicker"><span class="kicker-no">05</span> BEFORE YOU INSTALL</p>
-            <h2 id="install-title">安装前，<em>先把话说在前头。</em></h2>
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>06</span><span>安装与状态</span><span>Before you install</span></p>
+            <h2 id="install-title">安装前，<br><em>先把话说在前头。</em></h2>
           </div>
-          <div class="section-head-side">
-            <p>哪些已经验过、哪些还没在真机上跑过，都写在这里。软件是免费的，也应当被如实介绍。</p>
-            <p class="source-note source-note--plain"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> 没有写「已实测」的，就是不冒充实测。</p>
+          <div class="chapter-side">
+            <p class="chapter-deck">哪些已经验过、哪些还没在真机上跑过，都写在这里。软件是免费的，也应当被如实介绍。</p>
+            <p class="chapter-meta">没有写「已实测」的，就是不冒充实测。</p>
           </div>
         </header>
 
         <div class="install-grid">
-          <article class="install-card reveal" aria-labelledby="install-android-title">
-            <div class="install-card-head">
-              <span class="install-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
-              <div><span class="platform-kicker">ANDROID</span><h3 id="install-android-title">给 Android 8.0+</h3></div>
-            </div>
-            <ol class="steps">
+          <article class="install-card reveal">
+            <p class="install-label"><span class="platform-kicker">ANDROID</span>给 Android 8.0+</p>
+            <ul>
               <li>下载 APK；系统询问时，允许当前浏览器或文件管理器「安装未知应用」。</li>
               <li>与 v2.3 使用同一签名证书，可直接覆盖升级；versionCode 24 / versionName 2.4。</li>
               <li>需要系统 WebView 支持 WebGL 2；动态壁纸可跟随应用或自选场景。</li>
-            </ol>
-            <p class="install-status install-status--warn"><span>验证状态</span>签名、对齐、内容校验通过；<b>尚未在 Android 真机安装运行</b>。</p>
+            </ul>
+            <p class="install-status">验证状态：签名、对齐、内容校验通过；尚未在 Android 真机安装运行。</p>
           </article>
 
-          <article class="install-card reveal" aria-labelledby="install-windows-title">
-            <div class="install-card-head">
-              <span class="install-icon" aria-hidden="true"><svg class="icon"><use href="#i-windows"></use></svg></span>
-              <div><span class="platform-kicker">WINDOWS</span><h3 id="install-windows-title">给 Windows 10 / 11 x64</h3></div>
-            </div>
-            <ol class="steps">
-              <li><b>运行过旧版？先从系统托盘右键「退出」。</b>再双击新版 exe，避免旧版占用 WebView2 配置目录。</li>
+          <article class="install-card reveal">
+            <p class="install-label"><span class="platform-kicker">WINDOWS</span>给 Windows 10 / 11 x64</p>
+            <ul>
+              <li>运行过旧版？先从系统托盘右键「退出」。再双击新版 exe，避免旧版占用 WebView2 配置目录。</li>
               <li>若 SmartScreen 提示「Windows 已保护你的电脑 / 未知发布者」，点「更多信息 → 仍要运行」。应用未做代码签名，不会要求你关闭杀毒软件。</li>
               <li>需要 Microsoft WebView2 Runtime：Win11 通常自带；缺少时可安装微软官方 Evergreen Runtime。</li>
-            </ol>
-            <p class="install-status install-status--ok"><span>验证状态</span>主窗口、桌面、竖屏自检通过；<b>未代码签名</b>。Ctrl + Alt + D 可切换互动桌面。</p>
+            </ul>
+            <p class="install-status">验证状态：主窗口、桌面、竖屏自检通过；未代码签名。Ctrl + Alt + D 可切换互动桌面。</p>
           </article>
 
-          <article class="install-card reveal" aria-labelledby="install-mac-title">
-            <div class="install-card-head">
-              <span class="install-icon" aria-hidden="true"><svg class="icon"><use href="#i-laptop"></use></svg></span>
-              <div><span class="platform-kicker">MACOS</span><h3 id="install-mac-title">给 Mac 的先行版</h3></div>
-            </div>
-            <ol class="steps">
+          <article class="install-card reveal">
+            <p class="install-label"><span class="platform-kicker">MACOS</span>给 Mac 的先行版</p>
+            <ul>
               <li>按芯片下载 Apple 芯片版或 Intel 版 ZIP，解压得到 .app。</li>
               <li>应用未签名、未公证，Gatekeeper 可能阻止打开；可在「系统设置 → 隐私与安全性」允许，或尝试右键「打开」。</li>
               <li>若系统仍不允许运行，请等后续签名版本；不建议为此关闭整机安全防护。</li>
-              <li>v2.4 起桌面是原生桌面层、不接收鼠标也不主动抢焦点：桌面图标交给 Finder；要拨草、点兔子或调节天气，请从菜单栏「打开主窗口」或 Control + Option + D 返回。</li>
-            </ol>
-            <p class="install-status install-status--warn"><span>验证状态</span>两架构归档、权限、符号链接、内置页面及窗口创建/返回逻辑已检查；<b>未在 Mac 实机运行；图标显示与拖拽仍需真机确认</b>。</p>
+              <li>v2.4 的桌面窗口类型不接收鼠标也不主动抢焦点：桌面图标交给 Finder；要拨草、点兔子或调节天气，请从菜单栏「打开主窗口」或 Control + Option + D 返回。</li>
+            </ul>
+            <p class="install-status">验证状态：两架构归档、权限、符号链接、内置页面及窗口创建 / 返回逻辑已检查；未在 Mac 实机运行；图标显示与拖拽仍需真机确认。</p>
           </article>
 
-          <article class="install-card reveal" aria-labelledby="install-iphone-title">
-            <div class="install-card-head">
-              <span class="install-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
-              <div><span class="platform-kicker">IPHONE</span><h3 id="install-iphone-title">给 iPhone 的三种方式</h3></div>
-            </div>
-            <ol class="steps">
-              <li><b>Xcode 工程：</b>在 Mac 上用 Xcode 打开 Meadow.xcodeproj，在 Signing &amp; Capabilities 选自己的开发团队，iOS 17+ 真机运行。</li>
-              <li><b>主屏幕 PWA：</b>把 <code>iphone-pwa/</code> 内四个文件放到同一个 HTTPS 目录，用 Safari 打开，分享菜单「添加到主屏幕」。首次联网加载成功后可离线打开；实时天气仍需联网，不提供原生实况照片导出。</li>
-              <li><b>四季锁屏：</b>4 张 JPG 直接保存使用。它们是静态图，不是实况照片；实况照片需在应用内生成。</li>
-            </ol>
-            <p class="install-status install-status--warn"><span>验证状态</span>Xcode 工程资源、PWA 离线重载与四季锁屏图已核对；<b>未在 iPhone 真机运行，未提供签名 IPA</b>。</p>
+          <article class="install-card reveal">
+            <p class="install-label"><span class="platform-kicker">IPHONE</span>给 iPhone 的三种方式</p>
+            <ul>
+              <li><strong>Xcode 工程：</strong>在 Mac 上用 Xcode 打开 Meadow.xcodeproj，在 Signing &amp; Capabilities 选自己的开发团队，iOS 17+ 真机运行。</li>
+              <li><strong>主屏幕 PWA：</strong>把 iphone-pwa/ 内四个文件放到同一个 HTTPS 目录，用 Safari 打开，分享菜单「添加到主屏幕」。首次联网加载成功后可离线打开；实时天气仍需联网，不提供原生实况照片导出。</li>
+              <li><strong>四季锁屏：</strong>4 张 JPG 直接保存使用。它们是静态图，不是实况照片；实况照片需在应用内生成。</li>
+            </ul>
+            <p class="install-status">验证状态：Xcode 工程资源、PWA 离线重载与四季锁屏图已核对；未在 iPhone 真机运行，未提供签名 IPA。</p>
           </article>
         </div>
 
-        <div class="web-strip reveal">
-          <div class="web-strip-copy">
-            <span class="web-strip-icon" aria-hidden="true"><svg class="icon"><use href="#i-globe"></use></svg></span>
-            <div>
-              <h3>网页版 · 不安装也能打开</h3>
-              <p>下载单文件 HTML，用支持 WebGL 2 的浏览器打开；也可直接打开本站里的同一份文件。首次加载后即可离线使用，天气同步才需要联网。</p>
-            </div>
+        <div class="install-web reveal">
+          <div>
+            <p class="sub-kicker">网页版 · 不安装也能打开</p>
+            <h3>下载单文件 HTML，用支持 WebGL 2 的浏览器打开。</h3>
+            <p>也可以直接打开本站里的同一份文件。首次加载后即可离线使用，天气同步才需要联网。</p>
           </div>
-          <div class="web-strip-actions">
-            <a class="btn btn--forest btn--sm" href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">直接打开网页版 <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
-            <a class="text-link" href="downloads/fengqi-sishi-v2.4-web.html" data-asset="web" download>下载单文件 HTML <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+          <div class="install-web-actions">
+            <a class="btn btn--sun" href="downloads/fengqi-sishi-v2.4-web.html" target="_blank" rel="noopener">直接打开网页版 <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+            <a class="btn btn--forest" href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-web.html" data-asset="web" download>下载单文件 HTML</a>
           </div>
         </div>
 
-        <div class="verify-panel reveal" aria-labelledby="verify-title">
+        <div class="verify-panel reveal">
           <div class="verify-head">
             <div>
               <p class="sub-kicker">STATUS BOARD</p>
@@ -860,117 +705,100 @@
             </div>
             <p>总结自 v2.4 更新说明与本地自检记录。它是自检与构建校验的边界，不是安全审计或所有硬件的兼容性保证。</p>
           </div>
-          <div class="table-scroll">
-            <table>
-              <thead>
-                <tr><th scope="col">范围</th><th scope="col">已完成 / 已验证</th><th scope="col">尚未验证 / 边界</th></tr>
-              </thead>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="验证状态表，可横向滚动">
+            <table class="verify-table">
+              <thead><tr><th scope="col">范围</th><th scope="col">已完成 / 已验证</th><th scope="col">尚未验证 / 边界</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Windows x64</th><td data-label="已完成 / 已验证">主窗口、桌面、竖屏自检通过；计时环/收获音/自动衔接与时长同步检查通过</td><td data-label="尚未验证 / 边界">未做代码签名；首次运行可能遇 SmartScreen；未在所有硬件与系统版本逐一实测</td></tr>
+                <tr><th scope="row">Windows x64</th><td data-label="已完成 / 已验证">主窗口、桌面、竖屏自检通过；计时环 / 收获音 / 自动衔接与时长同步检查通过</td><td data-label="尚未验证 / 边界">未做代码签名；首次运行可能遇 SmartScreen；未在所有硬件与系统版本逐一实测</td></tr>
                 <tr><th scope="row">Android</th><td data-label="已完成 / 已验证">APK 签名、对齐、内容校验通过；versionCode 24 / versionName 2.4；与 v2.3 使用同一签名证书</td><td data-label="尚未验证 / 边界">未在 Android 真机安装与运行</td></tr>
                 <tr><th scope="row">macOS</th><td data-label="已完成 / 已验证">Apple 芯片 / Intel 归档结构、权限、符号链接与内置页面已校验；桌面窗口创建及返回逻辑已模拟检查</td><td data-label="尚未验证 / 边界">未在 Mac 实机运行；未签名、未公证；Finder 图标显示与拖拽仍需真机确认</td></tr>
                 <tr><th scope="row">iPhone</th><td data-label="已完成 / 已验证">Xcode 工程资源、主屏幕 PWA 离线重载与四季锁屏 JPG 已核对</td><td data-label="尚未验证 / 边界">未在 iPhone 真机运行；未提供签名 IPA</td></tr>
-                <tr><th scope="row">网页单文件</th><td data-label="已完成 / 已验证">4 季 × 10 天气 × 7 时段共 280 组合、40 组纯景切换、离线重载与计时/声音测试通过</td><td data-label="尚未验证 / 边界">不同浏览器与显卡的 WebGL 2 表现可能不同</td></tr>
-                <tr><th scope="row">应用商店</th><td data-label="已完成 / 已验证">—</td><td data-label="尚未验证 / 边界"><b>未上架任何应用商店</b>：未上架 Google Play / App Store / Microsoft Store 等</td></tr>
+                <tr><th scope="row">网页单文件</th><td data-label="已完成 / 已验证">4 季 × 10 天气 × 7 时段共 280 组合、40 组纯景切换、离线重载与计时 / 声音测试通过</td><td data-label="尚未验证 / 边界">不同浏览器与显卡的 WebGL 2 表现可能不同</td></tr>
+                <tr><th scope="row">应用商店</th><td data-label="已完成 / 已验证">—</td><td data-label="尚未验证 / 边界">未上架任何应用商店：未上架 Google Play / App Store / Microsoft Store 等</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="verify-foot"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg> 如果你愿意帮忙补一条真机反馈，欢迎来 GitHub Issues 告诉我们设备型号与系统版本。</p>
+          <p class="verify-foot">如果你愿意帮忙补一条真机反馈，欢迎来 <a href="https://github.com/Jiangzhao233/fengqi-sishi/issues" data-account="github-issues">GitHub Issues</a> 告诉我们设备型号与系统版本。</p>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         PRIVACY & LICENSE
+         07 · 隐私与许可 — privacy
     ============================================================ -->
     <section class="section privacy" id="privacy" aria-labelledby="privacy-title">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span class="kicker-no">06</span> SMALL PRINT, PLAIN WORDS</p>
-          <div class="section-head-row">
+        <header class="chapter-head chapter-head--split reveal">
+          <div>
+            <p class="chapter-label"><span>07</span><span>隐私与许可</span><span>Small print, plain words</span></p>
             <h2 id="privacy-title">先说清楚：<br><em>你的时间，归你。</em></h2>
-            <p>不用登录，不建账号，也不把专注记录传到某个云端。想了解细节，下面还有完整的一页。</p>
+          </div>
+          <div class="chapter-side">
+            <p class="chapter-deck">不用登录，不建账号，也不把专注记录传到某个云端。想了解细节，下面还有完整的一页。</p>
           </div>
         </header>
 
-        <div class="trust-grid">
-          <article class="privacy-card reveal">
-            <div class="trust-head">
-              <span class="trust-icon" aria-hidden="true"><svg class="icon"><use href="#i-lock"></use></svg></span>
-              <div><span class="platform-kicker platform-kicker--cream">PRIVACY</span><h3>隐私，用三句话说完</h3></div>
-            </div>
-            <dl class="privacy-points">
-              <div>
-                <dt>不用账号</dt>
-                <dd>打开即用。没有注册、登录，没有账号体系；也没有需要你交出的手机号或邮箱。</dd>
-              </div>
-              <div>
-                <dt>记录只在本机</dt>
-                <dd>专注记录、偏好和场景设置保存在本机 localStorage。没有云同步；换设备、清浏览器数据或卸载应用不会自动带走它们。</dd>
-              </div>
-              <div>
-                <dt>天气是可选的联网</dt>
-                <dd>只有你主动选择位置或输入城市名时，才会向 Open-Meteo 发请求。拒绝定位也能手动选天气，完整离线玩耍。</dd>
-              </div>
-            </dl>
-            <div class="privacy-actions">
-              <a class="btn btn--sun btn--sm" href="privacy.html">读完整隐私说明 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
-              <span class="privacy-updated">最后更新<br><time datetime="2026-12-29">2026.12.29</time></span>
-            </div>
-          </article>
+        <div class="privacy-points reveal">
+          <div class="privacy-point">
+            <span class="privacy-no">01</span><h3>不用账号</h3>
+            <p>打开即用。没有注册、登录，没有账号体系；也没有需要你交出的手机号或邮箱。</p>
+          </div>
+          <div class="privacy-point">
+            <span class="privacy-no">02</span><h3>记录只在本机</h3>
+            <p>专注记录、偏好和场景设置保存在本机 localStorage。没有云同步；换设备、清浏览器数据或卸载应用不会自动带走它们。</p>
+          </div>
+          <div class="privacy-point">
+            <span class="privacy-no">03</span><h3>天气是可选的联网</h3>
+            <p>只有你主动选择位置或输入城市名时，才会向 Open-Meteo 发请求。拒绝定位也能手动选天气，完整离线玩耍。</p>
+          </div>
+        </div>
 
-          <article class="license-card reveal">
-            <div class="trust-head">
-              <span class="trust-icon trust-icon--ink" aria-hidden="true"><svg class="icon"><use href="#i-leaf"></use></svg></span>
-              <div><span class="platform-kicker">LICENSE &amp; CREDITS</span><h3>许可，尽量说人话</h3></div>
-            </div>
-            <p class="license-lead">个人免费使用 <span>·</span> 允许原包分享 <span>·</span> 不商用 / 不二次售卖</p>
-            <p>可以免费自己用，也可以把未经修改的完整原包原样分享给朋友。请不要拿去商业售卖、放进付费墙，或作为商品的一部分二次分发。</p>
-            <p class="license-draft"><svg class="icon" aria-hidden="true"><use href="#i-issue"></use></svg> 本许可已由项目所有者确认；第三方组件遵循各自许可。</p>
+        <div class="privacy-license reveal">
+          <div class="license-copy">
+            <p class="sub-kicker">LICENSE &amp; CREDITS</p>
+            <h3>许可，尽量说人话。</h3>
+            <p class="license-terms">个人免费使用 · 允许原包分享 · 不商用 / 不二次售卖</p>
+            <p>可以免费自己用，也可以把未经修改的完整原包原样分享给朋友。请不要拿去商业售卖、放进付费墙，或作为商品的一部分二次分发。本许可已由项目所有者确认；第三方组件遵循各自许可。</p>
             <div class="license-links">
-              <a href="LICENSE-风栖四时.md">《风栖四时》使用与分享许可</a>
-              <a href="THIRD-PARTY-NOTICES.md">第三方声明总览</a>
-              <a href="assets/licenses/Three.js-MIT.txt">Three.js · MIT</a>
-              <a href="assets/licenses/ZCOOLKuaiLe-OFL.txt">ZCOOL KuaiLe · OFL</a>
-              <a href="assets/licenses/LXGWWenKaiTC-OFL.txt">LXGW WenKai · OFL</a>
-              <a href="assets/licenses/WebView2-LICENSE.txt">WebView2 · LICENSE</a>
-              <a href="assets/licenses/WebView2-NOTICE.txt">WebView2 · NOTICE</a>
-              <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Open-Meteo · Terms &amp; Privacy <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+              <a class="btn btn--sun btn--sm" href="privacy.html">读完整隐私说明 <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              <a class="btn btn--forest btn--sm" href="LICENSE-风栖四时.md">《风栖四时》使用与分享许可</a>
             </div>
-            <p class="license-site-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> 本发布页不加载第三方 CDN、不设置 Cookie、不接入统计或广告脚本；字体与图片都在本地。天气数据来自 Open-Meteo，按其 CC BY 4.0 与 Terms 提供。</p>
-          </article>
+            <p class="license-updated">最后更新：2026.12.29 · 适用《风栖四时》v2.4</p>
+          </div>
+          <div class="license-list">
+            <p class="sub-kicker">THIRD-PARTY</p>
+            <ul>
+              <li><a href="THIRD-PARTY-NOTICES.md">第三方声明总览</a><span>NOTICES</span></li>
+              <li><a href="assets/licenses/Three.js-MIT.txt">Three.js · MIT</a><span>LICENSES</span></li>
+              <li><a href="assets/licenses/ZCOOLKuaiLe-OFL.txt">ZCOOL KuaiLe · OFL</a><span>FONT</span></li>
+              <li><a href="assets/licenses/LXGWWenKaiTC-OFL.txt">LXGW WenKai TC · OFL</a><span>FONT</span></li>
+              <li><a href="assets/licenses/NotoSerifSC-OFL.txt">Noto Serif SC · OFL</a><span>FONT</span></li>
+              <li><a href="assets/licenses/WebView2-LICENSE.txt">WebView2 · LICENSE</a><span>RUNTIME</span></li>
+              <li><a href="assets/licenses/WebView2-NOTICE.txt">WebView2 · NOTICE</a><span>RUNTIME</span></li>
+              <li><a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">Open-Meteo · Terms &amp; Privacy</a><span>DATA</span></li>
+            </ul>
+            <p class="license-note">本发布页不加载第三方 CDN、不设置 Cookie、不接入统计或广告脚本；字体、图片与脚本都在本地。天气数据来自 Open-Meteo，按其 CC BY 4.0 与 Terms 提供。</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         FEEDBACK
+         08 · 说句话 — feedback
     ============================================================ -->
     <section class="section feedback" id="feedback" aria-labelledby="feedback-title">
       <div class="wrap">
         <div class="feedback-card reveal">
           <div class="feedback-copy">
-            <p class="kicker"><span class="kicker-no">07</span> SAY HELLO</p>
+            <p class="chapter-label"><span>08</span><span>说句话</span><span>Say hello</span></p>
             <h2 id="feedback-title">如果它陪你坐了一会儿，<br><em>欢迎回来说一声。</em></h2>
             <p>安装不上、画面哪里不对、想要什么天气或小动物，都可以告诉我们。请尽量附上设备型号、系统版本和截图，会更好查。</p>
-            <p class="feedback-note"><svg class="icon" aria-hidden="true"><use href="#i-flower"></use></svg> 也欢迎只来说一句：今天的草地，好看吗？</p>
+            <p class="feedback-note">也欢迎只来说一句：今天的草地，好看吗？</p>
           </div>
-          <div class="feedback-links">
-            <a class="feedback-link" href="#feedback" data-account="github-issues">
-              <span class="feedback-icon" aria-hidden="true"><svg class="icon"><use href="#i-issue"></use></svg></span>
-              <span class="feedback-text"><strong>GitHub Issues</strong><small>适合 bug、安装问题与功能建议</small></span>
-              <svg class="icon feedback-arrow" aria-hidden="true"><use href="#i-external"></use></svg>
-            </a>
-            <a class="feedback-link" href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">
-              <span class="feedback-icon" aria-hidden="true"><svg class="icon"><use href="#i-chat"></use></svg></span>
-              <span class="feedback-text"><strong>itch.io 留言</strong><small>在 itch 项目页留句话，或顺手打个分</small></span>
-              <svg class="icon feedback-arrow" aria-hidden="true"><use href="#i-external"></use></svg>
-            </a>
-            <a class="feedback-link" href="#feedback" data-account="email">
-              <span class="feedback-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
-              <span class="feedback-text"><strong>邮件</strong><small><span data-contact-label>contactEmail 待配置</span> · <span data-contact-state>发布前填写</span></small></span>
-              <svg class="icon feedback-arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-            </a>
+          <div class="feedback-action">
+            <a class="btn btn--sun" href="https://github.com/Jiangzhao233/fengqi-sishi/issues" data-account="github-issues">GitHub Issues <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a>
+            <span>适合 bug、安装问题与功能建议</span>
+            <p class="feedback-small">GitHub 账号可以直接登录；不想注册，也可以通过 <a href="https://github.com/Jiangzhao233/fengqi-sishi/issues" data-account="github-issues">GitHub Issues</a> 查看大家的问题。</p>
           </div>
         </div>
       </div>
@@ -999,6 +827,7 @@
         <div>
           <h3>去逛逛</h3>
           <ul class="footer-links">
+            <li><a href="#update">四时有果</a></li>
             <li><a href="#gallery">四季一隅</a></li>
             <li><a href="#features">好玩之处</a></li>
             <li><a href="#story">迭代手记</a></li>
@@ -1012,17 +841,16 @@
             <li><a href="privacy.html">隐私说明</a></li>
             <li><a href="LICENSE-风栖四时.md">使用与分享许可</a></li>
             <li><a href="THIRD-PARTY-NOTICES.md">第三方声明</a></li>
-            <li><a href="downloads/fengqi-sishi-v2.4-readme-zh.txt" data-asset="readme" download>先读我</a></li>
-            <li><a href="downloads/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>SHA256 校验清单</a></li>
+            <li><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-readme-zh.txt" data-asset="readme" download>先读我</a></li>
+            <li><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/download/v2.4/fengqi-sishi-v2.4-SHA256SUMS.txt" data-asset="checksums" download>SHA256 校验清单</a></li>
           </ul>
         </div>
         <div>
           <h3>找到我们</h3>
           <ul class="footer-links">
-            <li><a href="#download" data-account="github-repo">GitHub <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a></li>
-            <li><a href="downloads/fengqi-sishi-v2.4-web.html" data-account="itch">itch.io <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a></li>
-            <li><a href="#feedback" data-account="github-issues">GitHub Issues</a></li>
-            <li><a href="#feedback" data-account="email"><span data-contact-label>contactEmail 待配置</span></a></li>
+            <li><a href="https://github.com/Jiangzhao233/fengqi-sishi" data-account="github-repo">GitHub <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg></a></li>
+            <li><a href="https://github.com/Jiangzhao233/fengqi-sishi/issues" data-account="github-issues">GitHub Issues</a></li>
+            <li><a href="https://github.com/Jiangzhao233/fengqi-sishi/releases/tag/v2.4" data-account="github-release">Release v2.4</a></li>
             <li><a href="#feedback">反馈与留言</a></li>
           </ul>
         </div>
