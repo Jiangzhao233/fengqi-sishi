@@ -6,7 +6,7 @@
  *   githubRepo    公开仓库名（建议 fengqi-sishi）
  *   itchUser      itch.io 用户名
  *   itchSlug      itch.io 项目 slug（建议 fengqi-sishi）
- *   releaseTag    Release 标签（v2.3 必须与 GitHub Release 的 tag 完全一致）
+ *   releaseTag    Release 标签（v2.4 必须与 GitHub Release 的 tag 完全一致）
  *   contactEmail  可选：真实反馈邮箱；暂不公开可保留 YOUR_EMAIL
  *   siteUrl       可选：GitHub Pages 地址，用于 canonical 与分享图绝对地址
  *
@@ -22,7 +22,7 @@ window.FENGQI_SITE_CONFIG = {
   githubRepo: "fengqi-sishi",
   itchUser: "",
   itchSlug: "",
-  releaseTag: "v2.3",
+  releaseTag: "v2.4",
   contactEmail: "",
   siteUrl: "https://jiangzhao233.github.io/fengqi-sishi/",
 };

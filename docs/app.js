@@ -23,7 +23,7 @@
   var repo = isReady(cfg.githubRepo) ? String(cfg.githubRepo).trim() : '';
   var itchUser = isReady(cfg.itchUser) ? String(cfg.itchUser).trim() : '';
   var itchSlug = isReady(cfg.itchSlug) ? String(cfg.itchSlug).trim() : '';
-  var releaseTag = isReady(cfg.releaseTag) ? String(cfg.releaseTag).trim() : 'v2.3';
+  var releaseTag = isReady(cfg.releaseTag) ? String(cfg.releaseTag).trim() : 'v2.4';
   var email = isReady(cfg.contactEmail) ? String(cfg.contactEmail).trim() : '';
 
   var githubReady = !!(owner && repo);
@@ -60,73 +60,73 @@
     ? 'https://' + encodeURIComponent(itchUser) + '.itch.io/' + encodeURIComponent(itchSlug)
     : '';
 
-  var WEB_LOCAL = 'downloads/fengqi-sishi-v2.3-web.html';
+  var WEB_LOCAL = 'downloads/fengqi-sishi-v2.4-web.html';
 
-  /* Release 附件的文件名必须与“待上传-GitHub-v2.3/”里的 ASCII 文件名完全一致。 */
+  /* Release 附件的文件名必须与“待上传-GitHub-v2.4/”里的 ASCII 文件名完全一致。 */
   var ASSETS = {
     android: {
-      file: 'fengqi-sishi-v2.3-android.apk',
-      local: 'downloads/fengqi-sishi-v2.3-android.apk',
+      file: 'fengqi-sishi-v2.4-android.apk',
+      local: 'downloads/fengqi-sishi-v2.4-android.apk',
       inSite: true
     },
     windows: {
-      file: 'fengqi-sishi-v2.3-windows-x64.exe',
-      local: 'downloads/fengqi-sishi-v2.3-windows-x64.exe',
+      file: 'fengqi-sishi-v2.4-windows-x64.exe',
+      local: 'downloads/fengqi-sishi-v2.4-windows-x64.exe',
       inSite: true
     },
     'windows-license': {
-      file: 'fengqi-sishi-v2.3-windows-LICENSE.txt',
-      local: 'downloads/fengqi-sishi-v2.3-windows-LICENSE.txt',
+      file: 'fengqi-sishi-v2.4-windows-LICENSE.txt',
+      local: 'downloads/fengqi-sishi-v2.4-windows-LICENSE.txt',
       inSite: true
     },
     'windows-notice': {
-      file: 'fengqi-sishi-v2.3-windows-NOTICE.txt',
-      local: 'downloads/fengqi-sishi-v2.3-windows-NOTICE.txt',
+      file: 'fengqi-sishi-v2.4-windows-NOTICE.txt',
+      local: 'downloads/fengqi-sishi-v2.4-windows-NOTICE.txt',
       inSite: true
     },
     web: {
-      file: 'fengqi-sishi-v2.3-web.html',
-      local: 'downloads/fengqi-sishi-v2.3-web.html',
+      file: 'fengqi-sishi-v2.4-web.html',
+      local: 'downloads/fengqi-sishi-v2.4-web.html',
       inSite: true
     },
     readme: {
-      file: 'fengqi-sishi-v2.3-readme-zh.txt',
-      local: 'downloads/fengqi-sishi-v2.3-readme-zh.txt',
+      file: 'fengqi-sishi-v2.4-readme-zh.txt',
+      local: 'downloads/fengqi-sishi-v2.4-readme-zh.txt',
       inSite: true
     },
     notes: {
-      file: 'fengqi-sishi-v2.3-release-notes.txt',
-      local: 'downloads/fengqi-sishi-v2.3-release-notes.txt',
+      file: 'fengqi-sishi-v2.4-release-notes.txt',
+      local: 'downloads/fengqi-sishi-v2.4-release-notes.txt',
       inSite: true
     },
     checksums: {
-      file: 'fengqi-sishi-v2.3-SHA256SUMS.txt',
-      local: 'downloads/fengqi-sishi-v2.3-SHA256SUMS.txt',
+      file: 'fengqi-sishi-v2.4-SHA256SUMS.txt',
+      local: 'downloads/fengqi-sishi-v2.4-SHA256SUMS.txt',
       inSite: true
     },
     'mac-apple': {
-      file: 'fengqi-sishi-v2.3-macos-apple-silicon.zip',
-      local: '../风栖四时-v2.3/macOS/风栖四时-macOS-Apple芯片.zip',
+      file: 'fengqi-sishi-v2.4-macos-apple-silicon.zip',
+      local: '../风栖四时-v2.4/macOS/风栖四时-macOS-Apple芯片.zip',
       inSite: false
     },
     'mac-intel': {
-      file: 'fengqi-sishi-v2.3-macos-intel.zip',
-      local: '../风栖四时-v2.3/macOS/风栖四时-macOS-Intel.zip',
+      file: 'fengqi-sishi-v2.4-macos-intel.zip',
+      local: '../风栖四时-v2.4/macOS/风栖四时-macOS-Intel.zip',
       inSite: false
     },
     'iphone-xcode': {
-      file: 'fengqi-sishi-v2.3-iphone-xcode.zip',
-      local: '../风栖四时-v2.3/iPhone/风栖四时-Xcode工程.zip',
+      file: 'fengqi-sishi-v2.4-iphone-xcode.zip',
+      local: '../风栖四时-v2.4/iPhone/风栖四时-Xcode工程.zip',
       inSite: false
     },
     'iphone-pwa': {
-      file: 'fengqi-sishi-v2.3-iphone-pwa.zip',
-      local: 'downloads/fengqi-sishi-v2.3-iphone-pwa.zip',
+      file: 'fengqi-sishi-v2.4-iphone-pwa.zip',
+      local: 'downloads/fengqi-sishi-v2.4-iphone-pwa.zip',
       inSite: true
     },
     'iphone-locks': {
-      file: 'fengqi-sishi-v2.3-iphone-lockscreens.zip',
-      local: 'downloads/fengqi-sishi-v2.3-iphone-lockscreens.zip',
+      file: 'fengqi-sishi-v2.4-iphone-lockscreens.zip',
+      local: 'downloads/fengqi-sishi-v2.4-iphone-lockscreens.zip',
       inSite: true
     }
   };
